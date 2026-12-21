@@ -43,8 +43,8 @@ def page_text(url):
     return open(f).read() if os.path.exists(f) else None
 
 
-def main(date):
-    run = os.path.join(ROOT, 'runs', date)
+def main(date, slot='morning', run_dir=None):
+    run = run_dir or os.path.join(ROOT, 'runs', date)
     picked = json.load(open(os.path.join(run, 'picked.json')))
     dicts = json.load(open(os.path.join(run, 'dict.json')))
     sent_p = os.path.join(ROOT, 'data', 'sent.json')
@@ -90,15 +90,21 @@ def main(date):
         keep[it['type']].append(item)
         sent[key] = date
 
-    day = {'date': date, 'batches': [{'type': t, 'slot': 'morning', 'items': v} for t, v in keep.items() if v]}
-    json.dump(day, open(os.path.join(ROOT, 'days', f'{date}.json'), 'w'), ensure_ascii=False, indent=1)
+    day_p = os.path.join(ROOT, 'days', f'{date}.json')
+    existing = []
+    if os.path.exists(day_p):
+        prev = json.load(open(day_p))
+        existing = [b for b in prev.get('batches', []) if b.get('slot', 'morning') != slot]
+    new_batches = [{'type': t, 'slot': slot, 'items': v} for t, v in keep.items() if v]
+    day = {'date': date, 'batches': existing + new_batches}
+    json.dump(day, open(day_p, 'w'), ensure_ascii=False, indent=1)
     idx_p = os.path.join(ROOT, 'days', 'index.json')
     idx = json.load(open(idx_p)) if os.path.exists(idx_p) else []
     if date not in idx: idx.append(date)
     json.dump(sorted(idx), open(idx_p, 'w'))
     os.makedirs(os.path.dirname(sent_p), exist_ok=True)
     json.dump(sent, open(sent_p, 'w'), ensure_ascii=False, indent=0)
-    summary = f"kept spoken={len(keep['spoken'])} written={len(keep['written'])} dropped={sum(1 for r in report if r.startswith('DROP'))} sources={len(per_src)}"
+    summary = f"slot={slot} kept spoken={len(keep['spoken'])} written={len(keep['written'])} dropped={sum(1 for r in report if r.startswith('DROP'))} sources={len(per_src)}"
     open(os.path.join(run, 'report.txt'), 'w').write(summary + '\n' + '\n'.join(report))
     print(summary); print('\n'.join(report))
 
@@ -127,4 +133,7 @@ def url_canon(base_id):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1])
+    date = sys.argv[1]
+    slot = sys.argv[2] if len(sys.argv) > 2 else 'morning'
+    run_dir = sys.argv[3] if len(sys.argv) > 3 else os.path.join(ROOT, 'runs', date)
+    main(date, slot, run_dir)
