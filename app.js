@@ -16,7 +16,7 @@ const state = {
   data: null,
   view: 'today',    // 'today' | 'archive' | 'focus' | 'sources'
   tab: 'spoken',    // 'spoken' | 'written'
-  slot: 'all',      // 'all' | 'morning' | 'noon' | 'evening'
+  slot: null,       // null (newest) | 'all' | 'morning' | 'noon' | 'evening'
   starOnly: false,
   shuffled: false,
   shuffleOrder: [],
@@ -142,12 +142,12 @@ function updateSlotSelect(itemsBySlot) {
   const sel = $('#slotSelect');
   const total = Object.values(itemsBySlot).reduce((a, b) => a + b.length, 0);
   const opts = [];
-  for (const k of Object.keys(SLOTS)) {
+  for (const k of Object.keys(SLOTS).reverse()) {
     if (itemsBySlot[k]?.length) opts.push([k, `${SLOTS[k]} ${itemsBySlot[k].length}`]);
   }
-  if (opts.length > 1) opts.unshift(['all', `All ${total}`]);
+  if (opts.length > 1) opts.push(['all', `All ${total}`]);
   if (!opts.length) opts.push(['all', 'All 0']);
-  if (!opts.some(([k]) => k === state.slot)) state.slot = opts[0][0];
+  if (!state.slot || !opts.some(([k]) => k === state.slot)) state.slot = opts[0][0];
   sel.innerHTML = opts.map(([k, l]) => `<option value="${k}"${k === state.slot ? ' selected' : ''}>${esc(l)}</option>`).join('');
   $('#slotIco').textContent = SLOT_ICONS[state.slot] || '◷';
 
@@ -352,11 +352,12 @@ function shuffleIds(ids) {
 async function load(date) {
   state.date = date;
   state.data = null;
+  state.slot = null;
   state.shuffled = false;
   state.shuffleOrder = [];
   state.sel.clear();
   if (date) {
-    const r = await fetch(`days/${date}.json`, { cache: 'no-cache' });
+    const r = await fetch(`days/${date}.json?v=${Date.now()}`, { cache: 'no-store' });
     if (r.ok) state.data = await r.json();
     history.replaceState(null, '', `#${date}`);
   }
@@ -383,7 +384,7 @@ document.addEventListener('click', async e => {
   const sb = e.target.closest('.seg-btn');
   if (sb) {
     state.tab = sb.dataset.tab;
-    state.slot = 'all';
+    state.slot = null;
     state.shuffled = false;
     state.shuffleOrder = [];
     render();
@@ -477,7 +478,7 @@ $('#favSel').onclick = () => {
 $('#clearSel').onclick = () => { state.sel.clear(); render(); };
 
 (async () => {
-  const r = await fetch('days/index.json', { cache: 'no-cache' });
+  const r = await fetch(`days/index.json?v=${Date.now()}`, { cache: 'no-store' });
   state.dates = r.ok ? (await r.json()).sort() : [];
   const want = location.hash.slice(1);
   load(state.dates.includes(want) ? want : state.dates.at(-1));
