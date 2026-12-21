@@ -3,31 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1f6feb">
+<meta name="theme-color" content="#f7f7f5">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>每日地道英文表达</title>
 <link rel="manifest" href="manifest.json">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <div class="bar">
-    <button id="prev" class="nav" aria-label="前一天">‹</button>
-    <h1 id="date">…</h1>
-    <button id="next" class="nav" aria-label="后一天">›</button>
-  </div>
-  <div class="bar">
-    <nav class="tabs" role="tablist">
-      <button data-tab="spoken" class="tab active">🎙 口语</button>
-      <button data-tab="written" class="tab">📰 书面</button>
-      <button data-tab="favs" class="tab">收藏夹</button>
+<header class="hero">
+  <div class="wrap">
+    <nav class="vtabs" role="tablist" aria-label="主导航">
+      <button data-view="today" class="vtab active" role="tab">Today</button>
+      <button data-view="archive" class="vtab" role="tab">Archive</button>
+      <button data-view="focus" class="vtab" role="tab">Focus</button>
+      <button data-view="sources" class="vtab" role="tab">Sources</button>
     </nav>
-    <label class="filter"><input type="checkbox" id="starOnly"> 只看精选</label>
+    <h1 id="pageTitle">…</h1>
   </div>
 </header>
-<main id="main"></main>
-<footer id="sources"></footer>
-<div id="selbar" hidden>已选 <b id="selcount">0</b> 条 <button id="favSel">收藏</button><button id="clearSel" class="ghost">取消</button></div>
+
+<div id="controls" class="controls">
+  <div class="wrap controls-in">
+    <div class="seg" role="tablist" aria-label="内容分类">
+      <button data-tab="spoken" class="seg-btn active" role="tab">Spoken</button>
+      <button data-tab="written" class="seg-btn" role="tab">Written</button>
+    </div>
+    <button id="starPill" class="star-pill" aria-pressed="false" title="只看精选">
+      <span class="star-ico">☆</span>
+      <span id="starCount">0</span>
+      <span class="dot" hidden></span>
+    </button>
+  </div>
+</div>
+
+<div id="subbar" class="subbar">
+  <div class="wrap subbar-in">
+    <label class="slot-wrap">
+      <span id="slotIco" aria-hidden="true">☀</span>
+      <select id="slotSelect" aria-label="时段筛选"></select>
+      <span class="chev" aria-hidden="true">▾</span>
+    </label>
+    <button id="shuffleBtn" class="shuffle-btn" type="button">⇄ Show all</button>
+  </div>
+</div>
+
+<main id="main" class="wrap"></main>
+<footer id="sources" class="wrap"></footer>
+
+<div id="selbar" hidden>已选 <b id="selcount">0</b> 条 <button id="favSel" type="button">收藏</button><button id="clearSel" class="ghost" type="button">取消</button></div>
 <div id="toast" hidden></div>
 <script src="app.js"></script>
 </body>
