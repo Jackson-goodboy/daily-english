@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f6feb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>每日地道英文表达</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <button id="prev" class="nav" aria-label="前一天">‹</button>
+    <h1 id="date">…</h1>
+    <button id="next" class="nav" aria-label="后一天">›</button>
+  </div>
+  <div class="bar">
+    <nav class="tabs" role="tablist">
+      <button data-tab="spoken" class="tab active">🎙 口语</button>
+      <button data-tab="written" class="tab">📰 书面</button>
+    </nav>
+    <label class="filter"><input type="checkbox" id="starOnly"> 只看精选</label>
+  </div>
+</header>
+<main id="main"></main>
+<footer id="sources"></footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "每日地道英文表达",
+  "short_name": "每日表达",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fafaf8",
+  "theme_color": "#1f6feb"
+}

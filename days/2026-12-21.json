@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-21",
+  "batches": [
+    {
+      "type": "spoken",
+      "slot": "morning",
+      "items": [
+        {
+          "id": "2026-12-21-everything-but-the-kitchen-sink",
+          "expr": "throw everything but the kitchen sink at something",
+          "core": "everything but the kitchen sink",
+          "def": "to use every possible means to deal with a problem",
+          "quote": "But I’m throwing everything in the kitchen sink at it.",
+          "source": "The Tim Ferriss Show #877 · 谈延缓认知衰退",
+          "note": "标准说法是 everything but the kitchen sink，字面是“除了厨房水槽，什么都搬上了”，夸张地说用尽一切办法。原句里 Tim 顺口说成了 in，正说明这是脱口而出的高频习语。",
+          "scene": "说自己为一个难题把能想到的办法全用上了，比如备考、调养身体、救一个快要失败的项目。",
+          "synonyms": ["pull out all the stops", "leave no stone unturned"],
+          "dict": {
+            "en": "We seem to take everything but the kitchen sink when we go camping.",
+            "zh": "我们去露营时好像什么都带上了，就差把厨房水槽也搬走。",
+            "src": "Oxford Learner's · AI译"
+          },
+          "links": {}
+        }
+      ]
+    },
+    {
+      "type": "written",
+      "slot": "morning",
+      "items": [
+        {
+          "id": "placeholder-written-1",
+          "placeholder": true,
+          "expr": "（排版占位）",
+          "def": "这张是占位卡片，用来展示书面标签的样子",
+          "quote": "第一批真实外刊语料核对后会替换这里，不会出现编造的原句。",
+          "source": "占位"
+        }
+      ]
+    }
+  ]
+}
