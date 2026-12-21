@@ -1,0 +1,14 @@
+{
+  "level": "C2",
+  "schedule": "CRON_TZ=Asia/Shanghai 0 5 * * *",
+  "daily_count": 100,
+  "ratio": {
+    "spoken": 67,
+    "written": 33
+  },
+  "sources": "podcasts_primary_publications_secondary",
+  "uses": ["teaching", "writing"],
+  "include_quote_zh": true,
+  "include_dict_zh": true,
+  "favorites_enabled": true
+}

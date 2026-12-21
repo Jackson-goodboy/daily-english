@@ -20,12 +20,15 @@
     <nav class="tabs" role="tablist">
       <button data-tab="spoken" class="tab active">🎙 口语</button>
       <button data-tab="written" class="tab">📰 书面</button>
+      <button data-tab="favs" class="tab">收藏夹</button>
     </nav>
     <label class="filter"><input type="checkbox" id="starOnly"> 只看精选</label>
   </div>
 </header>
 <main id="main"></main>
 <footer id="sources"></footer>
+<div id="selbar" hidden>已选 <b id="selcount">0</b> 条 <button id="favSel">收藏</button><button id="clearSel" class="ghost">取消</button></div>
+<div id="toast" hidden></div>
 <script src="app.js"></script>
 </body>
 </html>
