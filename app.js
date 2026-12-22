@@ -1,7 +1,7 @@
 const SLOTS = { morning: 'Morning', noon: 'Noon', evening: 'Evening' };
 const SLOT_ICONS = { all: '◷', morning: '☀', noon: '◐', evening: '☾' };
 const MARKS = [['learned', '学会了'], ['easy', '太简单'], ['notint', '不感兴趣'], ['star', '★ 精选']];
-const RATES = [0.75, 0.9, 1.0, 1.15, 1.25, 1.5];
+const RATES = [0.75, 1.0, 1.25, 1.5, 1.75, 2.0, 2.5];
 // shortcut: marks/favs live in localStorage (per device); cloud sync is a later step.
 const loadStore = k => { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch { return {}; } };
 const marks = loadStore('de-marks');
