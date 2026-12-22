@@ -1,6 +1,7 @@
 const SLOTS = { morning: 'Morning', noon: 'Noon', evening: 'Evening' };
 const SLOT_ICONS = { all: '◷', morning: '☀', noon: '◐', evening: '☾' };
 const MARKS = [['learned', '学会了'], ['easy', '太简单'], ['notint', '不感兴趣'], ['star', '★ 精选']];
+const RATES = [0.75, 0.9, 1.0, 1.15, 1.25, 1.5];
 // shortcut: marks/favs live in localStorage (per device); cloud sync is a later step.
 const loadStore = k => { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch { return {}; } };
 const marks = loadStore('de-marks');
@@ -10,6 +11,7 @@ const save = () => {
   localStorage.setItem('de-favs', JSON.stringify(favs));
 };
 
+const savedRate = parseFloat(localStorage.getItem('de-rate'));
 const state = {
   dates: [],
   date: null,
@@ -17,12 +19,66 @@ const state = {
   view: 'today',    // 'today' | 'archive' | 'focus' | 'sources'
   tab: 'spoken',    // 'spoken' | 'written'
   slot: null,       // null (newest) | 'all' | 'morning' | 'noon' | 'evening'
+  rate: RATES.includes(savedRate) ? savedRate : 1.0,
   starOnly: false,
   shuffled: false,
   shuffleOrder: [],
   sel: new Set(),
   shown: {},
 };
+
+const player = new Audio();
+player.preload = 'none';
+let playingSrc = null;
+
+function setPlayerRate(rate) {
+  player.playbackRate = rate;
+  if ('preservesPitch' in player) player.preservesPitch = true;
+  if ('webkitPreservesPitch' in player) player.webkitPreservesPitch = true;
+}
+
+function syncPlayButtons() {
+  document.querySelectorAll('.play-btn').forEach(b => {
+    const on = Boolean(playingSrc && b.dataset.src === playingSrc && !player.paused);
+    b.classList.toggle('playing', on);
+    b.textContent = on ? '❚❚' : '🔊';
+  });
+}
+
+player.addEventListener('loadedmetadata', () => setPlayerRate(state.rate));
+player.addEventListener('play', () => { setPlayerRate(state.rate); syncPlayButtons(); });
+player.addEventListener('pause', syncPlayButtons);
+player.addEventListener('ended', () => { playingSrc = null; syncPlayButtons(); });
+player.addEventListener('error', () => {
+  if (!playingSrc) return;
+  playingSrc = null;
+  syncPlayButtons();
+  toast('音频加载失败');
+});
+
+function toggleAudio(src) {
+  if (playingSrc === src && !player.paused) {
+    player.pause();
+    return;
+  }
+  if (playingSrc !== src) {
+    player.pause();
+    playingSrc = src;
+    player.src = src;
+  }
+  setPlayerRate(state.rate);
+  player.play().catch(() => {
+    playingSrc = null;
+    syncPlayButtons();
+    toast('播放失败，请再点一次');
+  });
+}
+
+function playBtn(src, label) {
+  if (!src) return '';
+  const on = Boolean(playingSrc && src === playingSrc && !player.paused);
+  return `<button type="button" class="play-btn${on ? ' playing' : ''}" data-src="${esc(src)}" aria-label="${esc(label)}" title="${esc(label)}">${on ? '❚❚' : '🔊'}</button>`;
+}
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -126,6 +182,10 @@ function updateChrome() {
   $('.seg').style.visibility = state.view === 'today' ? 'visible' : 'hidden';
   document.querySelectorAll('.seg-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === state.tab));
 
+  const sp = $('#speedPill');
+  sp.textContent = `${state.rate}x`;
+  sp.classList.toggle('fast', state.rate !== 1.0);
+
   const sc = starCount();
   $('#starCount').textContent = sc;
   const pill = $('#starPill');
@@ -161,9 +221,10 @@ function cardHtml(it, n, isFirst, extra = '') {
   const q = queryLinks(it);
   const noteIco = it._type === 'written' ? '📰' : '🎙️';
   const d = it.dict;
+  const a = it.audio || {};
   const dictBox = d
     ? `<div class="dict-box">
-        <div class="den">📖 ${esc(d.en)}</div>
+        <div class="den">📖 ${esc(d.en)}${playBtn(a.dict, '朗读词典例句')}</div>
         ${d.zh ? `<div class="dzh">${esc(d.zh)}</div>` : ''}
         <span class="ds">— ${esc(d.src)}</span>
       </div>`
@@ -174,12 +235,12 @@ function cardHtml(it, n, isFirst, extra = '') {
     : `<label class="pick" title="选中批量收藏">${fav ? '<span class="faved">已收藏</span>' : ''}<input type="checkbox" ${state.sel.has(it.id) ? 'checked' : ''}></label>`;
   return `<article class="card${isFirst ? ' first' : ''}${it.placeholder ? ' placeholder' : ''}${state.sel.has(it.id) ? ' selected' : ''}" data-id="${esc(it.id)}">
     <div class="head">
-      <p class="expr"><span class="num">${n}.</span>${esc(it.expr)}</p>
+      <p class="expr"><span class="num">${n}.</span>${esc(it.expr)}${playBtn(a.expr, '朗读表达')}</p>
       ${pick}
     </div>
     <p class="def">${esc(it.def)}</p>
     <blockquote>
-      <span class="qen">${highlightQuote(it.quote, it.expr, it.core)}</span>
+      <span class="qen">${highlightQuote(it.quote, it.expr, it.core)}${playBtn(a.quote, '朗读原句')}</span>
       ${it.quote_zh ? `<span class="zh">${esc(it.quote_zh)}<span class="ds">（AI译）</span></span>` : ''}
       <span class="src">${esc(it.source)}</span>
     </blockquote>
@@ -405,6 +466,11 @@ document.addEventListener('click', async e => {
     catch { toast('复制失败，请长按选择文字'); }
     return;
   }
+  const pb = e.target.closest('.play-btn[data-src]');
+  if (pb) {
+    toggleAudio(pb.dataset.src);
+    return;
+  }
   const c = e.target.closest('.card');
   if (!c) return;
   if (e.target.matches('.pick input')) {
@@ -433,6 +499,15 @@ document.addEventListener('click', async e => {
     if (state.starOnly && k === 'star') render();
   }
 });
+
+$('#speedPill').onclick = () => {
+  const nextIdx = (RATES.indexOf(state.rate) + 1) % RATES.length;
+  state.rate = RATES[nextIdx];
+  localStorage.setItem('de-rate', String(state.rate));
+  setPlayerRate(state.rate);
+  updateChrome();
+  toast(`朗读语速 ${state.rate}x`);
+};
 
 $('#starPill').onclick = () => {
   state.starOnly = !state.starOnly;
