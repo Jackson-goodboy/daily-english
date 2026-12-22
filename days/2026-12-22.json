@@ -1,0 +1,2419 @@
+{
+ "date": "2026-12-22",
+ "batches": [
+  {
+   "type": "spoken",
+   "slot": "morning",
+   "items": [
+    {
+     "id": "2026-12-22-as-an-aside",
+     "expr": "as an aside",
+     "core": "as an aside",
+     "def": "Used to introduce a brief, parenthetical remark or digression from the main topic.",
+     "quote": "As an aside, allow me to look back briefly and mention something that I’ve been struggling with a bit.",
+     "quote_zh": "顺便插一句，请允许我短暂回顾一下我最近一直在纠结的一件事。",
+     "source": "Lex Fridman Podcast #489 · 谈亚马逊未接触部落",
+     "note": "话语标记，意为“顺便一提/插一句”，比 by the way 更显从容、有条理。常用于句首，暗示下文只是简短插叙，随后会回到主线。",
+     "scene": "在演讲、播客或长文论述中，需要自然过渡到一个简短的背景补充或个人感悟时使用。",
+     "synonyms": [
+      "by the way",
+      "incidentally",
+      "on a side note"
+     ],
+     "dict": {
+      "en": "The informative asides about rural life make this wine guide rather special.",
+      "zh": "这本品酒指南不时插入一些有关乡村生活的描述，这让人感到耳目一新。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://lexfridman.com/paul-rosolie-3-transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/aside"
+     }
+    },
+    {
+     "id": "2026-12-22-have-yet-to",
+     "expr": "have yet to",
+     "core": "have yet to",
+     "def": "Have not done or experienced something up to the present, often implying it remains an open possibility.",
+     "quote": "They don’t realize you’re dealing with a civilization of people that is still nomadic, still uses bamboo-tipped arrows, still lives naked in the Amazon rainforest, has knowledge of medicines that we have yet to encounter or may never discover, and that they can hit a spider monkey out of the treetops at 40 meters.",
+     "quote_zh": "他们没有意识到，自己面对的是这样一个文明群体：他们依然过着游牧生活，依然使用竹尖箭矢，依然赤身生活在亚马逊雨林中，掌握着我们尚未接触、甚至可能永远无法发现的草药知识，还能在40米开外把蜘蛛猴从树梢上射落。",
+     "source": "Lex Fridman Podcast #489 · 谈亚马逊未接触部落",
+     "note": "书面与正式口语高频句式，意为“尚未、还没有”，比简单的 haven't 更紧凑且带有“未来仍有可能发生”的预期色彩。后接动词原形。",
+     "scene": "在学术写作、深度访谈或正式报告中，表达某项认知、技术或目标“至今仍未达成”时使用。",
+     "synonyms": [
+      "be yet to",
+      "have still to"
+     ],
+     "dict": {
+      "en": "They have yet to make a decision.",
+      "zh": "他们还没有作出决定。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://lexfridman.com/paul-rosolie-3-transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/yet"
+     }
+    },
+    {
+     "id": "2026-12-22-tall-tale",
+     "expr": "tall tale",
+     "core": "a tall tale",
+     "def": "An exaggerated, hard-to-believe story or rumor, often treated as myth rather than fact.",
+     "quote": "You know, it’s like people say, “There’s Bigfoot,” or, “Don’t go there, it’s haunted.” It was like a tall tale almost.",
+     "quote_zh": "你知道，就像人们常说“那里有大脚怪”或者“别去那儿，闹鬼”一样。这听起来几乎像个天方夜谭。",
+     "source": "Lex Fridman Podcast #489 · 谈亚马逊未接触部落",
+     "note": "地道习语，指“天方夜谭、荒诞不经的传闻或吹牛故事”，常带有一点怀疑或调侃的语气。既可用于口语叙事，也可用于评论中把某种说法归为夸张臆测。",
+     "scene": "在讲述或反驳听起来过于离奇、令人难以置信的传闻或故事时使用。",
+     "synonyms": [
+      "tall story",
+      "far-fetched story",
+      "urban legend"
+     ],
+     "dict": {
+      "en": "After dinner she told me a tall story about her pet.",
+      "zh": "晚饭后，她给我讲了一个听上去有些荒诞的故事，是关于她的宠物的。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://lexfridman.com/paul-rosolie-3-transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/tall-story"
+     }
+    },
+    {
+     "id": "2026-12-22-dead-in-the-water",
+     "expr": "dead in the water",
+     "core": "dead in the water",
+     "def": "Completely stalled, powerless, or doomed to fail with no prospect of moving forward.",
+     "quote": "If you have infinite optionality, you are dead in the water.",
+     "quote_zh": "如果你拥有无限的选择余地，反而会寸步难行、陷入僵局。",
+     "source": "The Tim Ferriss Show · 谈自动化与效率原则",
+     "note": "源自航海的经典习语（船失去动力停在水中），意为“彻底搁浅、注定失败、毫无进展”。常作表语，用于强调计划、项目或人陷入僵局。",
+     "scene": "在商业分析、策略讨论或议论文中，指出某个方案因缺乏聚焦或阻力过大而彻底行不通时使用。",
+     "synonyms": [
+      "doomed to fail",
+      "going nowhere",
+      "stalled"
+     ],
+     "dict": {
+      "en": "So how does a government revive an economy that is dead in the water?",
+      "zh": "那么政府怎样才能使一蹶不振的经济起死回生呢？",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/11/21/timeless-principles-transcript/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/be-dead-in-the-water"
+     }
+    },
+    {
+     "id": "2026-12-22-let-someone-coast",
+     "expr": "let someone coast",
+     "core": "let them coast",
+     "def": "To allow someone or something to run on autopilot without active attention or effort.",
+     "quote": "And I was letting the best customers coast because they were so easy to deal with.",
+     "quote_zh": "而对于那些最优质的客户，就因为他们很好打交道，我反而放任他们自流，没有主动跟进。",
+     "source": "The Tim Ferriss Show · 谈自动化与效率原则",
+     "note": "动词 coast 在此表示“不费力地惯性滑行、吃老本”，let someone coast 指因为对方省心或现状平稳而放任不管、不再投入精力。极具母语级商业与管理语感。",
+     "scene": "在复盘管理失误、客户维护或学习工作习惯时，形容因省心或惯性而疏于投入时使用。",
+     "synonyms": [
+      "put on autopilot",
+      "coast along"
+     ],
+     "dict": {
+      "en": "While I struggled, my sister coasted through school with top grades.",
+      "zh": "上学时我总觉得很吃力，而我妹妹却一路学得轻轻松松，成绩一直很优异。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/11/21/timeless-principles-transcript/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/coast"
+     }
+    },
+    {
+     "id": "2026-12-22-bite-the-bullet",
+     "expr": "bite the bullet",
+     "core": "bite the bullet",
+     "def": "To force yourself to do something difficult, unpleasant, or scary that you have been putting off.",
+     "quote": "Before I did it the first time, it was also terrifying. Took me a long time to bite the bullet.",
+     "quote_zh": "在第一次这么做之前，我也觉得非常可怕。我花了很长时间才下定决心硬着头皮去面对。",
+     "source": "The Tim Ferriss Show · 谈自动化与效率原则",
+     "note": "高频地道习语，指“咬紧牙关、硬着头皮去做某件一直逃避的难事”。带有明知艰难或痛苦却不得不果断下决心的决心感。",
+     "scene": "在分享克服拖延、做出艰难商业决策或面对挑战的经历时使用。",
+     "synonyms": [
+      "take the plunge",
+      "grit your teeth",
+      "face the music"
+     ],
+     "dict": {
+      "en": "I hate going to the dentist, but I'll just have to bite the bullet.",
+      "zh": "我不愿去看牙医，但看来我不得不硬着头皮去。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/11/21/timeless-principles-transcript/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/bite-the-bullet"
+     }
+    },
+    {
+     "id": "2026-12-22-at-a-visceral-level",
+     "expr": "at a visceral level",
+     "core": "at a visceral level",
+     "def": "Deeply felt on an emotional, instinctive, gut level rather than merely understood intellectually.",
+     "quote": "All the things that he’d been trying to teach me hit me at a visceral level.",
+     "quote_zh": "他一直试图教给我的所有道理，终于在切身体验中直击我的内心深处。",
+     "source": "Conversations with Tyler Ep. 283 · 谈原则成长与家族传承",
+     "note": "高阶书面与访谈搭配，visceral 原意为“内脏的”，引申为“发自肺腑的、直击本能的”。常与 hit、feel、understand 搭配，对比纯理性的抽象认知。",
+     "scene": "在反思成长经历、撰写书评影评或深度探讨价值观时，强调某种领悟来自切肤之痛而非纸上谈兵。",
+     "synonyms": [
+      "deep down",
+      "instinctively"
+     ],
+     "dict": {
+      "en": "His approach to acting is visceral rather than intellectual.",
+      "zh": "他的表演重真情实感，而不是只讲技巧。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/chase-koch/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/visceral"
+     }
+    },
+    {
+     "id": "2026-12-22-go-off-the-rails",
+     "expr": "go off the rails",
+     "core": "off the rails",
+     "def": "To lose control and start behaving in a reckless, erratic, or unacceptable way.",
+     "quote": "My mother came back and told my father, like, “This kid’s going off the rails. What are we going to do with him?”",
+     "quote_zh": "我母亲回来跟我父亲说，大概是：“这孩子快彻底跑偏了，我们该拿他怎么办？”",
+     "source": "Conversations with Tyler Ep. 283 · 谈原则成长与家族传承",
+     "note": "形象习语（火车脱轨），指人“误入歧途、失控跑偏”，或项目/局势“彻底失控、偏离正轨”。口语与新闻评论中都很常见，语气生动。",
+     "scene": "在讨论个人成长弯路、团队管理失序或某个计划偏离原定轨道时使用。",
+     "synonyms": [
+      "go astray",
+      "spiral out of control"
+     ],
+     "dict": {
+      "en": "He went off the rails in his first year at university.",
+      "zh": "他刚上大学一年级行为就很出格。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/chase-koch/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/go-off-the-rails"
+     }
+    },
+    {
+     "id": "2026-12-22-be-inured-to",
+     "expr": "be inured to",
+     "core": "inured to",
+     "def": "Having become accustomed to something unpleasant, difficult, or shocking so that it no longer bothers or surprises one.",
+     "quote": "One of the things that I think people don’t necessarily recognize, or maybe they’re inured to, is the extraordinary extent to which private-equity firms have been able to bring in the brightest lights of government into the industry.",
+     "quote_zh": "我认为人们未必意识到的——或者说也许早已习以为常的——一件事，就是私募股权公司竟能如此大规模地将政界最耀眼的人物招揽进这个行业。",
+     "source": "Freakonomics Radio Oct 20, 2026 · 私募股权政商旋转门",
+     "note": "指对长期存在的负面或反常现象逐渐麻木、习以为常，常带批判或反思意味。正式与评论语体常见，后接名词或动名词。",
+     "scene": "在分析社会麻木心理、行业潜规则或政策评论写作时使用。",
+     "synonyms": [
+      "desensitized to",
+      "habituated to",
+      "accustomed to"
+     ],
+     "dict": {
+      "en": "After spending some time on the island they became inured to the hardships.",
+      "zh": "在岛上呆了一段时间后，他们适应了那儿的艰苦生活。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/are-private-equity-firms-plundering-the-u-s-economy-update/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/inure-to"
+     }
+    },
+    {
+     "id": "2026-12-22-sleight-of-hand",
+     "expr": "sleight of hand",
+     "core": "sleight of hand",
+     "def": "Clever, deceptive reasoning or manipulation designed to obscure the truth, likened to a magician's manual trickery.",
+     "quote": "Now, that’s sort of a legal sleight of hand, because in public statements, Carlyle had said it bought it.",
+     "quote_zh": "这算是一种法律上的障眼法，因为在公开声明中，凯雷曾表示自己收购了这家公司。",
+     "source": "Freakonomics Radio Oct 20, 2026 · 私募股权法律免责话术",
+     "note": "原指魔术师的手法戏法，引申为以巧妙却狡猾的话术、法律或财务手段掩盖实质、规避责任。常见搭配如 legal / accounting / rhetorical sleight of hand。",
+     "scene": "在拆穿商业话术、法律漏洞或论证偷换概念时使用。",
+     "synonyms": [
+      "legerdemain",
+      "chicanery",
+      "trickery"
+     ],
+     "dict": {
+      "en": "By some statistical sleight of hand the government has produced figures showing that unemployment has recently fallen.",
+      "zh": "通过在统计数字上耍些手腕，政府弄出了一些显示最近失业率下降的数字。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/are-private-equity-firms-plundering-the-u-s-economy-update/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/sleight-of-hand"
+     }
+    },
+    {
+     "id": "2026-12-22-per-se",
+     "expr": "per se",
+     "core": "per se",
+     "def": "By, of, or in itself; considered intrinsically rather than through associated factors.",
+     "quote": "As you’re describing the problem—or the potential problem—with a pet-care rollup, let’s say, how much of the problem as you see it is private equity per se versus consolidation generally?",
+     "quote_zh": "就你描述的宠物护理行业并购整合的问题——或者说潜在问题——而言，在你看来有多少问题源于私募股权本身，又有多少源于普遍的行业集中化？",
+     "source": "Freakonomics Radio Oct 20, 2026 · 区分私募与行业垄断",
+     "note": "源自拉丁语，意为“就其本身而言”，用于在讨论中把核心对象与连带变量剥离。多置于名词或否定结构之后，句法精准克制。",
+     "scene": "在学术辨析、政策讨论或商业分析中界定因果归属时使用。",
+     "synonyms": [
+      "in itself",
+      "by itself",
+      "intrinsically"
+     ],
+     "dict": {
+      "en": "Research shows that it is not divorce per se that harms children, but the continuing conflict between parents.",
+      "zh": "研究表明，对孩子造成伤害的不是离婚本身，而是父母间持续的矛盾。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/are-private-equity-firms-plundering-the-u-s-economy-update/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/per-se"
+     }
+    },
+    {
+     "id": "2026-12-22-egregious-breach-of-trust",
+     "expr": "egregious breach of trust",
+     "core": "breach of trust",
+     "def": "A flagrant and shocking violation of the confidence or duty placed in someone, especially in public office.",
+     "quote": "We owe, to the people we serve, to treat them with respect and to keep them informed about things that affect them. And this was such a egregious breach of that trust.",
+     "quote_zh": "我们有责任以尊重的态度对待我们所服务的民众，并让他们及时知晓与自身息息相关的事务。而这正是对那份信任的公然践踏。",
+     "source": "This American Life #894 · 批评军演扰民破坏信任",
+     "note": "egregious 专指“极其恶劣、令人发指的”，与 breach of trust 搭配具有强烈道德谴责力。（注：口语转录保留了说话人连读时的冠词口误 a。）",
+     "scene": "在公共事务问责、职业伦理批判或正式演讲中谴责失信行为时使用。",
+     "synonyms": [
+      "flagrant violation of trust",
+      "betrayal of trust"
+     ],
+     "dict": {
+      "en": "The former Minister was found guilty of appropriation of public funds, forgery and breach of trust.",
+      "zh": "这名前部长被判犯有挪用公款、伪造文书及背信罪。",
+      "src": "Longman · AI译"
+     },
+     "links": {
+      "source": "https://www.thisamericanlife.org/894/transcript",
+      "dict": "https://www.ldoceonline.com/dictionary/breach-of-trust"
+     }
+    },
+    {
+     "id": "2026-12-22-sit-bolt-upright",
+     "expr": "sit bolt upright",
+     "core": "bolt upright",
+     "def": "To sit up suddenly with a completely straight back, typically from shock, alarm, or sudden realization.",
+     "quote": "But all of a sudden, it was like someone poked me awake. And I sat bolt upright.",
+     "quote_zh": "但突然间，就像有人猛地把我戳醒了一样，我一下子笔直坐了起来。",
+     "source": "This American Life #894 · 紧急接生时的惊觉反应",
+     "note": "副词 bolt 在此表示“笔直如箭地”，形象描绘受惊或猛然醒悟时瞬间挺直上身的动作。常用于叙事写作与生动的口头回忆。",
+     "scene": "在讲故事、叙事写作或描述突发警觉与惊醒瞬间时使用。",
+     "synonyms": [
+      "sit straight up"
+     ],
+     "dict": {
+      "en": "Suddenly she sat bolt upright as if something had startled her.",
+      "zh": "她突然直挺挺地坐了起来，好像受了惊吓似的。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.thisamericanlife.org/894/transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/bolt-upright"
+     }
+    },
+    {
+     "id": "2026-12-22-in-the-wake-of",
+     "expr": "in the wake of",
+     "core": "in the wake of",
+     "def": "Coming after or as a consequence of an event, especially a disaster, crisis, or major upheaval.",
+     "quote": "He'd done videos like this in the past, in the wake of the Eaton Fire last year, letting people know when it was safe to drink the water or eat vegetables from their gardens, that kind of thing.",
+     "quote_zh": "他过去也拍过类似的视频——就在去年伊顿山火过后，告诉居民什么时候可以安全饮水、什么时候可以放心吃自家菜园里的蔬菜之类。",
+     "source": "This American Life #894 · 火灾后发布社区安全贴士",
+     "note": "源于船尾留下的尾波，引申为重大事件或危机“紧随其后、作为余波”。比简单的 after 更具连带影响与时间紧迫感。",
+     "scene": "在新闻评论、历史回顾或灾难与危机应对讨论中交代后续行动时使用。",
+     "synonyms": [
+      "in the aftermath of",
+      "following"
+     ],
+     "dict": {
+      "en": "Airport security was extra tight in the wake of yesterday's bomb attacks.",
+      "zh": "昨天的炸弹袭击发生之后，机场安检变得格外严格。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.thisamericanlife.org/894/transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/in-the-wake-of"
+     }
+    },
+    {
+     "id": "2026-12-22-lend-itself-to",
+     "expr": "lend itself to",
+     "core": "lend itself to",
+     "def": "To be naturally suited for, adaptable to, or capable of supporting a particular use or purpose.",
+     "quote": "So, this is a very limited method of recording messages, and it doesn’t lend itself to recording grammar.",
+     "quote_zh": "因此，这是一种非常有限的信息记录方式，并不适合用来记录语法。",
+     "source": "Lex Fridman Podcast #487 · 象形文字的表达局限",
+     "note": "书面与学术高频搭配，客观评价某方法、媒介或结构“天然适合/不适合”某种用途。否定式 doesn't lend itself to 尤为地道，语气委婉而精准。",
+     "scene": "在评估方案局限性、媒介特性或学术论证中的方法论对比时使用。",
+     "synonyms": [
+      "be suited to",
+      "be conducive to",
+      "be amenable to"
+     ],
+     "dict": {
+      "en": "The novel's complex, imaginative style does not lend itself to translation.",
+      "zh": "小说复杂而充满想象力的风格无法翻译出来。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://lexfridman.com/irving-finkel-transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/lend"
+     }
+    },
+    {
+     "id": "2026-12-22-from-the-outset",
+     "expr": "from the outset",
+     "core": "from the outset",
+     "def": "From the very beginning of an endeavor, process, or period.",
+     "quote": "And having exercised that rigor from the outset, it meant that the thing became streamlined and stayed more or less as it was all the way through, for three millennia or more.",
+     "quote_zh": "正因为从一开始就施行了这种严谨规范，这套体系得以精简成型，并在随后的三千多年里大体保持原貌延续下来。",
+     "source": "Lex Fridman Podcast #487 · 早期词典编纂确立规范",
+     "note": "意为“从一开始、自始便”，比 from the beginning 更凝练正式。常与 establish、exercise rigor、make clear 等高阶动词搭配，强调初始原则的决定性作用。",
+     "scene": "在阐述制度设计、项目复盘或论证初始标准的重要性时使用。",
+     "synonyms": [
+      "from the start",
+      "right from the beginning"
+     ],
+     "dict": {
+      "en": "I made it clear right from the outset that I disapproved.",
+      "zh": "我从一开始就明确表示不赞成。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://lexfridman.com/irving-finkel-transcript",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/outset"
+     }
+    },
+    {
+     "id": "2026-12-22-canary-in-the-coal-mine",
+     "expr": "canary in the coal mine",
+     "core": "canary in the coal mine",
+     "def": "An early warning sign of impending danger, decline, or broader systemic change.",
+     "quote": "I’ve talked about the canary in the coal mine, which is prescriptive nonfiction in the form of books.",
+     "quote_zh": "我之前提过“煤矿里的金丝雀”这个早期预警信号，指的就是指导性非虚构类图书。",
+     "source": "The Tim Ferriss Show · 谈AI冲击出版与播客",
+     "note": "源自矿工带金丝雀下井监测毒气的典故，比喻在危机全面爆发前率先显现苗头的早期预警信号。多作表语或宾语，常与“serve as”“act as”搭配，极具画面感。",
+     "scene": "在商业分析、行业评论或议论文写作中，点出某个先行指标或早期风险信号时使用。",
+     "synonyms": [
+      "early warning sign",
+      "bellwether",
+      "harbinger"
+     ],
+     "dict": {
+      "en": "Among the species at risk is the silvery minnow, the river's equivalent of a canary in a coal mine.",
+      "zh": "处于风险中的物种包括银鲦鱼，它就如同这条河流的早期预警信号（“煤矿里的金丝雀”）。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/11/12/qa-with-tim-how-to-get-unstuck-transcript/",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/canary"
+     }
+    },
+    {
+     "id": "2026-12-22-in-cahoots-with",
+     "expr": "in cahoots with",
+     "core": "in cahoots with",
+     "def": "Collaborating secretly or in a self-serving alliance with someone, often to mutual advantage.",
+     "quote": "The imperial bureaucracy is more and more in cahoots with local clans to whom they actually outsource a fair amount of the things that they were supposed to do.",
+     "quote_zh": "帝国官僚体系越来越与地方宗族串通一气，实际上把本该由自己承担的相当一部分事务外包给了它们。",
+     "source": "Conversations with Tyler Ep. 282 · 剖析中国传统宗族与官僚关系",
+     "note": "典型 C2 习语，指双方暗中勾结、私下串通或形成利益同盟，通常带有“图谋私利、不够光明正大”的轻微贬义色彩。注意“cahoots”在此固定用复数形式。",
+     "scene": "在历史分析、政治评论或商业报道中，批判权力寻租、利益勾结或暗箱合作时使用。",
+     "synonyms": [
+      "in league with",
+      "in collusion with",
+      "hand in glove with"
+     ],
+     "dict": {
+      "en": "It's reckoned that someone in the government was in cahoots with the assassin.",
+      "zh": "人们认为政府中有人与杀手相互勾结。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/joel-mokyr/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/cahoots"
+     }
+    },
+    {
+     "id": "2026-12-22-run-one-s-own-show",
+     "expr": "run one's own show",
+     "core": "run their own show",
+     "def": "To be completely in charge of managing an organization, project, or operation independently.",
+     "quote": "They grew, in large part, because the Westerners that came there and settled there and actually ran their own show.",
+     "quote_zh": "这些城市之所以发展起来，很大程度上是因为来到这里定居的西方人实际上完全由自己做主、独立运作。",
+     "source": "Conversations with Tyler Ep. 282 · 谈近代通商口岸城市兴起",
+     "note": "地道形象的习语，把事业或机构比作“一台戏”，意为“独自掌舵、自己说了算”。既可褒义赞赏自主权，也可中性描述不受外部干预的独立运作状态。",
+     "scene": "在商业讨论、管理复盘或制度史分析中，描述某方掌握绝对主导权或独立操盘时使用。",
+     "synonyms": [
+      "call the shots",
+      "be in the driver's seat",
+      "manage one's own affairs"
+     ],
+     "dict": {
+      "en": "If you need help, ask Mark - he's running the show.",
+      "zh": "如果你需要帮助，跟马克说一声——他是这儿的头儿。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/joel-mokyr/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/run-the-show"
+     }
+    },
+    {
+     "id": "2026-12-22-for-my-money",
+     "expr": "for my money",
+     "core": "for my money",
+     "def": "In my opinion or judgment, especially when choosing the best explanation or option.",
+     "quote": "Certainly, for my money, what really defines the divergence is that, technologically, the gap between the two countries starts to become visible at the time of the Renaissance, in terms of a whole bunch of things that you see growing in Europe and stagnant in China.",
+     "quote_zh": "当然，依我之见，真正定义这一分流的，是两国之间的技术差距在文艺复兴时期开始显现——欧洲在诸多领域不断增长，而中国却趋于停滞。",
+     "source": "Conversations with Tyler Ep. 282 · 论中西技术分流的时间节点",
+     "note": "高级口语及评论写作中常见的话语标记，字面意为“如果要我下注的话”，实指“在我看来、依我判断”。比“in my opinion”更显自信、老练与口语地道感。",
+     "scene": "在学术访谈、圆桌讨论或书评写作中，亮明个人核心判断或选定最佳解释时使用。",
+     "synonyms": [
+      "in my book",
+      "to my mind",
+      "as far as I'm concerned"
+     ],
+     "dict": {
+      "en": "For my money, Sunday is the best day to travel because the roads are quiet.",
+      "zh": "在我看来，星期天驾车外出最理想，因为路上很清静。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/joel-mokyr/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/for-my-money"
+     }
+    },
+    {
+     "id": "2026-12-22-phone-it-in",
+     "expr": "phone it in",
+     "core": "phoning it in",
+     "def": "To perform a task lazily, mechanically, or without genuine effort and engagement.",
+     "quote": "I am big fans of all of you—except for NPR, just a bunch of celebs phoning it in.",
+     "quote_zh": "我非常喜欢你们在座各位——除了 NPR，那不过是一群名人在敷衍了事罢了。",
+     "source": "Freakonomics Radio Ep. 690 · 调侃名人做播客敷衍了事",
+     "note": "源自演员不用心排练、仿佛“打电话走个过场”的比喻，指做事敷衍、缺乏投入或诚意。口语与文艺/媒体评论中极为高频，常用进行时“phoning it in”作批评。",
+     "scene": "在影评、媒体批评或日常吐槽中，讽刺某人表现流于表面、全无干劲时使用。",
+     "synonyms": [
+      "go through the motions",
+      "mail it in",
+      "slack off"
+     ],
+     "dict": {
+      "en": "The actor phoned in his performance without a hint of personality.",
+      "zh": "这个演员自然而然地表演，没有显露半点自己。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/its-show-business-baby/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/phone-in"
+     }
+    },
+    {
+     "id": "2026-12-22-hard-to-come-by",
+     "expr": "hard to come by",
+     "core": "hard to come by",
+     "def": "Difficult to find, obtain, or verify due to scarcity or lack of availability.",
+     "quote": "This is probably a good time to say that one of the many quirks of the podcast business is that there’s no industry-wide tracking system, so firm numbers are hard to come by.",
+     "quote_zh": "现在正好适合提一句：播客行业的众多怪象之一是没有全行业统一的统计体系，因此确切数据很难获取。",
+     "source": "Freakonomics Radio Ep. 690 · 指出播客行业数据缺失现状",
+     "note": "核心短语动词“come by”意为“设法得到、获取”，固定搭配“hard to come by”比“hard to get/find”更书面且地道。常用于描述可靠数据、证据、机会或人才的稀缺。",
+     "scene": "在调研报告、商业分析或学术写作中，说明一手数据、确凿证据或优质资源稀缺时使用。",
+     "synonyms": [
+      "scarce",
+      "elusive",
+      "difficult to obtain"
+     ],
+     "dict": {
+      "en": "Cheap organic food is still difficult to come by.",
+      "zh": "便宜的有机食品仍然很难买到。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/its-show-business-baby/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/come-by"
+     }
+    },
+    {
+     "id": "2026-12-22-hold-one-s-tongue",
+     "expr": "hold one's tongue",
+     "core": "hold my tongue",
+     "def": "to deliberately refrain from speaking or expressing an opinion, especially to avoid causing offense or trouble",
+     "quote": "And I had to learn how to rephrase things, how to hold my tongue on certain things.",
+     "quote_zh": "于是我不得不学着换种方式表达，学着在某些事情上管住自己的嘴。",
+     "source": "This American Life #893 · 谈学会克制言辞",
+     "note": "指刻意忍住不说、保持沉默，尤其在想反驳或脱口而出冒犯之言时克制自己。比单纯的 keep quiet 更强调主观上的克制与隐忍。",
+     "scene": "在高级口语叙事或写作中描述“忍住不发声、避免口无遮拦”的克制反应时使用。",
+     "synonyms": [
+      "bite one's tongue",
+      "keep quiet",
+      "keep one's counsel"
+     ],
+     "dict": {
+      "en": "I'm going to have to learn to hold my tongue (= to not say things that upset people).",
+      "zh": "我以后得学会管住自己的嘴。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.thisamericanlife.org/893/transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/hold-tongue"
+     }
+    },
+    {
+     "id": "2026-12-22-hang-on",
+     "expr": "hang on",
+     "core": "everything hangs on",
+     "def": "to depend entirely or crucially on a particular factor, condition, or definition",
+     "quote": "Here’s the issue. Everything here hangs on what it means to understand.",
+     "quote_zh": "问题就在这儿。这里的一切都取决于“理解”究竟意味着什么。",
+     "source": "Lex Fridman Podcast #486 · 界定“理解”的核心",
+     "note": "此处不是“稍等”，而是指“完全取决于、维系于”，强调某一点是全局成立的关键支点。常以 Everything / A lot hangs on... 起句，立论干净有力。",
+     "scene": "在辩论或议论文开篇点出决定整个论证成败的核心前提或关键定义时使用。",
+     "synonyms": [
+      "hinge on",
+      "rest on",
+      "turn on"
+     ],
+     "dict": {
+      "en": "A lot hangs on this decision.",
+      "zh": "很多事情都取决于这个决定。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://lexfridman.com/michael-levin-2-transcript",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/hang-on"
+     }
+    },
+    {
+     "id": "2026-12-22-do-double-duty",
+     "expr": "do double duty",
+     "core": "doing double duty",
+     "def": "to serve two distinct functions or purposes at the same time",
+     "quote": "So eight is doing double duty. You got the cultural symbolism and then the actual structural work.",
+     "quote_zh": "所以“8”在这里身兼两职，既承载了文化象征意义，又承担了实打实的建筑结构功能。",
+     "source": "The Tim Ferriss Show #888 · 谈数字8的象征与结构作用",
+     "note": "地道习语，指一物或一人同时承担两项不同功能或职责。在说明设计巧思、修辞一语双关或资源高效利用时，比 serve two purposes 更凝练生动。",
+     "scene": "在分析设计、修辞或商业策略中某个元素“一举两得、身兼双责”时使用。",
+     "synonyms": [
+      "serve a dual purpose",
+      "pull double duty"
+     ],
+     "dict": {
+      "en": "This device can pull double duty as a decent laptop and an adequate tablet.",
+      "zh": "这款设备可以一机两用，既能当不错的笔记本电脑，也能当够用的平板电脑。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/11/05/lucky-888-my-tour-of-designing-luck-in-china-japan-and-korea-transcript/",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/double_1"
+     }
+    },
+    {
+     "id": "2026-12-22-at-a-premium",
+     "expr": "at a premium",
+     "core": "at a premium",
+     "def": "at a price higher than the standard or usual value due to high demand or special appeal",
+     "quote": "Apartments on floors ending in eight resold at a premium of about 7%.",
+     "quote_zh": "尾号带8的楼层公寓在转售时溢价约7%。",
+     "source": "The Tim Ferriss Show #888 · 谈成都带8楼层房价溢价",
+     "note": "经典商业与经济搭配，表示“以高于常规的价格（溢价）”，常与 sell、trade、resell 连用。也可抽象引申为某种品质或资源“极为抢手、备受推崇”。",
+     "scene": "在商业分析、财经写作或讨论市场供需与品牌溢价现象时使用。",
+     "synonyms": [
+      "above market value",
+      "at a markup"
+     ],
+     "dict": {
+      "en": "Shares are selling at a premium.",
+      "zh": "股票正在溢价出售。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/11/05/lucky-888-my-tour-of-designing-luck-in-china-japan-and-korea-transcript/",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/premium_1"
+     }
+    },
+    {
+     "id": "2026-12-22-but-i-digress",
+     "expr": "but I digress",
+     "core": "but I digress",
+     "def": "a rhetorical phrase used to acknowledge wandering off topic and to pivot back to the main subject",
+     "quote": "So it became this international global expression used by those involved with the maritime arts. But I digress.",
+     "quote_zh": "于是它成了航海界人士通用的一个全球性词汇。不过我扯远了。",
+     "source": "The Tim Ferriss Show #888 · 谈“台风”词源后拉回主线",
+     "note": "极为经典的C2话语标记，在演讲、播客或随笔中讲完一段有趣的插曲后，用它自嘲式地收束并拉回主线。简短有力，自带从容幽默的叙事节奏。",
+     "scene": "在口语演讲、播客分享或专栏写作中从旁白插曲顺滑切回核心议题时使用。",
+     "synonyms": [
+      "to get back to the point",
+      "anyway, back to the topic"
+     ],
+     "dict": {
+      "en": "But I digress. To get back to what I was saying, this poem reflects the poet's love of nature and his religious beliefs.",
+      "zh": "我跑题了。回到我刚才说过的话上来，这首诗反映了诗人对大自然的热爱和自己的宗教信仰。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/11/05/lucky-888-my-tour-of-designing-luck-in-china-japan-and-korea-transcript/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/digress"
+     }
+    },
+    {
+     "id": "2026-12-22-take-something-at-face-value",
+     "expr": "take something at face value",
+     "core": "at face value",
+     "def": "To accept what someone says or how something appears as true without questioning hidden motives or deeper irony.",
+     "quote": "Raphael, of course, an archangel, so maybe we should be taking what he’s saying at face value.",
+     "quote_zh": "拉斐尔毕竟是位大天使，所以或许我们本就该按字面意思去相信他说的话。",
+     "source": "Conversations with Tyler Ep. 281 · 解读乌托邦的叙述者",
+     "note": "意为“照表面意思全盘接受”，常隐含“其实未必可信”或“值得再三推敲”的批判视角。既可用于人际言辞，也常用于文本细读与舆论分析。",
+     "scene": "在写作或讨论中提醒读者不要轻信表面说辞、需要辨析讽刺或潜台词时使用。",
+     "synonyms": [
+      "accept uncritically",
+      "take literally"
+     ],
+     "dict": {
+      "en": "You shouldn't take anything she says at face value.",
+      "zh": "你不应该只看表面就轻信她说的话。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/joanne-paul/",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/face-value"
+     }
+    },
+    {
+     "id": "2026-12-22-deck-oneself-out-in",
+     "expr": "deck oneself out in",
+     "core": "decked out in",
+     "def": "To dress or adorn oneself ostentatiously in elaborate clothes, jewelry, or finery.",
+     "quote": "Those who deck themselves out in all this wealth are laughing stocks.",
+     "quote_zh": "那些把这般财富披挂满身的人，反而成了众人的笑柄。",
+     "source": "Conversations with Tyler Ep. 281 · 讽刺欧洲宫廷的奢华",
+     "note": "指刻意用华服或珠宝盛装打扮，常带“过度炫耀、略显滑稽”的微讽色彩。固定搭配介词 in，在正式书面评论和生动叙事中均很地道。",
+     "scene": "在文学评论、文化观察或叙事写作中描写刻意张扬的着装与排场时使用。",
+     "synonyms": [
+      "adorn oneself with",
+      "dress up in"
+     ],
+     "dict": {
+      "en": "The partygoers had all decked themselves out in tuxedos and ballgowns.",
+      "zh": "参加派对的人都盛装打扮，穿上了无尾礼服和舞会长裙。",
+      "src": "Cambridge · AI译"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/joanne-paul/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english/deck-out-in"
+     }
+    },
+    {
+     "id": "2026-12-22-be-poised-for",
+     "expr": "be poised for",
+     "core": "poised for",
+     "def": "To be completely ready and in a strong position for something important to happen soon.",
+     "quote": "The premise was simple: global demand for meat was strong and getting stronger; and because producing meat is so resource-intensive, it seemed as if meatless meat, like the Impossible Burger, was poised for a big breakthrough.",
+     "quote_zh": "这个前提很简单：全球肉类需求原本就很强劲且还在持续增长；而由于肉类生产极其消耗资源，像 Impossible Burger 这样的植物肉当时看似正蓄势待发，即将迎来重大突破。",
+     "source": "Freakonomics Radio Ep. 689 · 回顾植物肉的突破预期",
+     "note": "原指动物或舞者“保持平衡、蓄势待发”，引申为事物已具备条件、随时准备迎来转折或爆发。比 ready for 更具新闻评论与商业分析的张力。",
+     "scene": "在商业评论、趋势预测或议论文中描述行业或局势“万事俱备、即将突破”时使用。",
+     "synonyms": [
+      "on the verge of",
+      "primed for",
+      "geared up for"
+     ],
+     "dict": {
+      "en": "The military forces are poised for attack.",
+      "zh": "军队准备随时发起进攻。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/heres-why-your-hamburger-just-got-so-pricey/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/poised"
+     }
+    },
+    {
+     "id": "2026-12-22-refreshingly-direct",
+     "expr": "refreshingly direct",
+     "core": "refreshingly direct",
+     "def": "Pleasantly and surprisingly straightforward in a way that feels like a welcome break from evasive or convoluted language.",
+     "quote": "His writing is precise and refreshingly direct.",
+     "quote_zh": "他的文风精准犀利，坦率得令人耳目一新。",
+     "source": "Freakonomics Radio Ep. 689 · 评价农业经济学家的文风",
+     "note": "副词 refreshingly 与正面或率真类形容词搭配（如 refreshingly honest/candid），表达“在普遍迂回套话中显得格外痛快”。兼具赞赏语气与文体评判的精准度。",
+     "scene": "在书评、人物评价或讨论观点时称赞某人表达坦诚直白、不绕弯子时使用。",
+     "synonyms": [
+      "refreshingly candid",
+      "unusually forthright",
+      "disarmingly frank"
+     ],
+     "dict": {
+      "en": "They have been refreshingly honest with us.",
+      "zh": "他们对我们的坦诚让人耳目一新。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/heres-why-your-hamburger-just-got-so-pricey/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/refreshingly"
+     }
+    },
+    {
+     "id": "2026-12-22-go-through-the-motions",
+     "expr": "go through the motions",
+     "core": "go through the motions",
+     "def": "To perform a routine sequence of actions mechanically or out of habit, often without genuine engagement or conviction.",
+     "quote": "And he does, weirdly, sort of go through the normal motions of a bus driver at a bus stop.",
+     "quote_zh": "而且说来也怪，他倒还真像模像样地走完了巴士司机到站时的整套常规流程。",
+     "source": "This American Life Ep. 892 · 讲述失控司机到站放人",
+     "note": "原指“机械应付地走过场”，母语者常在 motions 前灵活插入修饰词（如这里的 normal）来贴合具体语境。生动传达“表面程序照旧、内里却反常或敷衍”的反差感。",
+     "scene": "在叙事或批评中描写某人只是按惯例应付差事、缺乏真心投入，或反常后仍照章走流程时使用。",
+     "synonyms": [
+      "do something mechanically",
+      "perform perfunctorily"
+     ],
+     "dict": {
+      "en": "He says he's been investigating my complaint, but I feel he's just going through the motions.",
+      "zh": "他说他一直在调查我的投诉，可我觉得他只是在敷衍了事。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.thisamericanlife.org/892/transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/go-through-the-motions"
+     }
+    },
+    {
+     "id": "2026-12-22-in-one-sitting",
+     "expr": "in one sitting",
+     "core": "in one sitting",
+     "def": "during a single continuous period of time without stopping or taking a break",
+     "quote": "I think these days with modern, you know, high-quality televisions, you don’t have to necessarily watch these films in one sitting, particularly when you’re rewatching them.",
+     "quote_zh": "我觉得如今有了画质很好的现代电视，你也不一定非要一口气把这些电影看完，尤其是重温的时候。",
+     "source": "Lex Fridman Podcast #484 · 谈电影节奏与观影习惯",
+     "note": "指“一口气、一次性不间断地”完成看电影、读书或工作等活动。常与动词 do、read、watch、finish 搭配，置于句尾作方式状语，比 all at once 更具画面感。",
+     "scene": "在日常讨论追剧、阅读长篇著作或一次性处理复杂任务时使用。",
+     "synonyms": [
+      "at a stretch",
+      "in one go",
+      "at one time"
+     ],
+     "dict": {
+      "en": "I read the book in one sitting.",
+      "zh": "我一口气把这本书读完了。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://lexfridman.com/dan-houser-transcript",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/sitting"
+     }
+    },
+    {
+     "id": "2026-12-22-at-the-tail-end-of",
+     "expr": "at the tail end of",
+     "core": "at the tail end",
+     "def": "right at the very end of a period of time, event, or process",
+     "quote": "I think that probably changed cinema at the tail end of the ’80s, early ’90s, more than any other film.",
+     "quote_zh": "我认为那部电影在八十年代末、九十年代初对电影界带来的改变，可能超过了其他任何影片。",
+     "source": "Lex Fridman Podcast #484 · 评经典黑帮电影影响",
+     "note": "意为“在……的最后阶段/尾声”，比 at the end of 更强调临近结束的那一小段。常接时间段、季节、趋势或队列（如 tail end of the recession/season）。",
+     "scene": "在口语叙事或评论文章中精准交代某事发生于某时代、季度或周期的末尾时使用。",
+     "synonyms": [
+      "toward the very end of",
+      "in the closing stages of"
+     ],
+     "dict": {
+      "en": "I only saw the tail end of the news.",
+      "zh": "我只看了新闻的最后一部分。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://lexfridman.com/dan-houser-transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/tail-end"
+     }
+    },
+    {
+     "id": "2026-12-22-in-that-capacity",
+     "expr": "in that capacity",
+     "core": "in that capacity",
+     "def": "in that particular official role, job, or function",
+     "quote": "How did the cooking in that capacity, cooking for the heads of state, most differ from cooking in the restaurants prior to that?",
+     "quote_zh": "在那种身份下——也就是为国家元首做饭——与您此前在餐厅掌勺相比，最大的不同是什么？",
+     "source": "The Tim Ferriss Show · 问询国宴主厨任职体验",
+     "note": "意为“以那种身份/在该职位上”，常可替换为 in an official/advisory capacity，是正式访谈与书面履历的高频搭配。能精准区分个人身份与特定职责。",
+     "scene": "在职场访谈、人物传记或正式写作中界定某人的特定职务或代理身份时使用。",
+     "synonyms": [
+      "in that role",
+      "in that position",
+      "in that function"
+     ],
+     "dict": {
+      "en": "She was speaking in her capacity as a novelist, rather than as a television presenter.",
+      "zh": "她是作为小说家而不是电视节目主持人在发言。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/10/27/jacques-pepin-transcript/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/capacity"
+     }
+    },
+    {
+     "id": "2026-12-22-have-carte-blanche",
+     "expr": "have carte blanche",
+     "core": "had carte blanche",
+     "def": "to have complete freedom and authority to act as one wishes",
+     "quote": "And we had carte blanche with Mr. Johnson to do to a certain extent what we wanted.",
+     "quote_zh": "而且在约翰逊先生那里，我们在一定程度上拥有完全的自主权，可以按自己的想法去做。",
+     "source": "The Tim Ferriss Show · 忆当年获充分授权研发",
+     "note": "源自法语（原意“空白支票”），指“拥有全权决定权、被放手自由发挥”。作不可数名词搭配 have/give someone carte blanche，语气比 free rein 更显正式授权。",
+     "scene": "在商业讨论、管理复盘或新闻评论中描述团队或负责人获充分授权时使用。",
+     "synonyms": [
+      "have free rein",
+      "have a free hand",
+      "be given full discretion"
+     ],
+     "dict": {
+      "en": "The landlord has given her carte blanche to redecorate the living room.",
+      "zh": "房东让她自主决定如何重新装修客厅。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/10/27/jacques-pepin-transcript/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/carte-blanche"
+     }
+    },
+    {
+     "id": "2026-12-22-venture-to-say",
+     "expr": "venture to say",
+     "core": "would venture to say",
+     "def": "to politely or cautiously express an opinion or claim that might be debated",
+     "quote": "In a way, if we had to say, is there over- or underrepresentation, I would venture to say it’s somewhat proportional to where we find Roblox players.",
+     "quote_zh": "从某种意义上说，如果非要问是否存在比例过高或过低的情况，我姑且认为，这在很大程度上与我们平台上玩家的分布比例相符。",
+     "source": "Conversations with Tyler Ep. 280 · 谈全球创作者分布比例",
+     "note": "意为“我敢说/姑且认为”，是高阶英语中极具分寸感的模糊限制语（hedging）。常以 I would venture to say 出现，既亮明判断，又保留谦逊与讨论余地。",
+     "scene": "在学术讨论、媒体采访或商务辩论中提出可能存在争议但自己有把握的判断时使用。",
+     "synonyms": [
+      "dare say",
+      "hazard a guess that",
+      "be inclined to think"
+     ],
+     "dict": {
+      "en": "She tentatively ventured the opinion that the project would be too expensive to complete, but the boss ignored her.",
+      "zh": "她有些犹豫但还是斗胆进言，认为完成那个项目花费太高，但老板不予理睬。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/dave-baszucki/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/venture"
+     }
+    },
+    {
+     "id": "2026-12-22-the-jury-is-still-out",
+     "expr": "the jury is still out",
+     "core": "the jury's still out",
+     "def": "no final decision or consensus has been reached on an issue yet",
+     "quote": "I feel the jury’s still out on that.",
+     "quote_zh": "我觉得这件事目前还尚无定论。",
+     "source": "Conversations with Tyler Ep. 280 · 议超级应用整合与拆分",
+     "note": "源自法庭陪审团尚未裁决，比喻“尚无定论、还需时间检验”。后常接介词 on 引出具体争议话题（the jury is still out on sth），在商业分析与社评中非常地道。",
+     "scene": "在探讨新技术前景、商业模式成败或尚未形成共识的公共议题时使用。",
+     "synonyms": [
+      "the verdict is still out",
+      "it remains to be seen",
+      "no consensus has been reached"
+     ],
+     "dict": {
+      "en": "The jury is still out on whether this is a good idea or not.",
+      "zh": "这是否是个好主意，目前尚无定论。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/dave-baszucki/",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/jury"
+     }
+    },
+    {
+     "id": "2026-12-22-a-disaster-waiting-to-happen",
+     "expr": "a disaster waiting to happen",
+     "core": "disaster waiting to happen",
+     "def": "A situation or thing that is almost certain to go badly wrong and cause serious trouble in the future.",
+     "quote": "So, are prediction markets an upgrade—or maybe a disaster waiting to happen?",
+     "quote_zh": "那么，预测市场究竟是一种升级——还是迟早要爆雷的灾难？",
+     "source": "Freakonomics Radio Ep. 687 · 预测市场访谈",
+     "note": "极具画面感的风险警示表达，暗含隐患早已埋下、暴发只是时间问题。也常替换作 an accident waiting to happen。",
+     "scene": "在辩论、评论写作或商业分析中指出某项看似光鲜的新事物潜藏重大风险时使用。",
+     "synonyms": [
+      "an accident waiting to happen",
+      "a ticking time bomb"
+     ],
+     "dict": {
+      "en": "Putting him in charge is a terrible idea. It's just a disaster waiting to happen.",
+      "zh": "让他来负责是个糟糕透顶的主意，这迟早会酿成大祸。",
+      "src": "Cambridge · AI译"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/are-prediction-markets-the-best-forecasting-tool-ever-or-just-another-casino/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english/disaster-waiting-to-happen"
+     }
+    },
+    {
+     "id": "2026-12-22-put-skin-in-the-game",
+     "expr": "put skin in the game",
+     "core": "skin in the game",
+     "def": "To have a personal financial or reputational stake in the outcome of an enterprise or decision.",
+     "quote": "If you believe in the crowd wisdom and people kind of putting skin in the game on something, it tends to be more accurate than other places.",
+     "quote_zh": "如果你相信群体智慧，相信人们把切身利益押在某件事上，那么它的预测往往比其他地方更准确。",
+     "source": "Freakonomics Radio Ep. 687 · 预测市场访谈",
+     "note": "意为“拿真金白银或切身利益做担保”，强调利益绑定带来的责任心与判断力。动词常搭配 put 或 have，如 have skin in the game。",
+     "scene": "在讨论激励机制、商业合作、投资决策或公共政策时论证“利益相关才会有真判断”。",
+     "synonyms": [
+      "have a stake in",
+      "have something at stake"
+     ],
+     "dict": {
+      "en": "If people have skin in the game, preventable costs fall.",
+      "zh": "如果人们切身利益攸关，可避免的成本就会下降。",
+      "src": "Cambridge · AI译"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/are-prediction-markets-the-best-forecasting-tool-ever-or-just-another-casino/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english/have-skin-in-the-game"
+     }
+    },
+    {
+     "id": "2026-12-22-you-name-it",
+     "expr": "you name it",
+     "core": "you name it",
+     "def": "Used after a list of examples to mean anything else of the same kind one could mention.",
+     "quote": "It’s about things that people care about or relate to or they understand, whether it’s in politics, the economy, climate, weather, culture, you name it.",
+     "quote_zh": "它关注的是人们关心、有共鸣或能理解的事情，无论是政治、经济、气候、天气还是文化，凡是你能想到的都有。",
+     "source": "Freakonomics Radio Ep. 687 · 预测市场访谈",
+     "note": "放在列举句末尾的高级口语话语标记，比 etc. 更有对话感和气势，相当于“凡是你能想到的，应有尽有”。通常单独成顿，前用逗号隔开。",
+     "scene": "在口语表达、演讲或非正式专栏写作中快速收束一长串同类举例并凸显涵盖面极广时使用。",
+     "synonyms": [
+      "and what have you",
+      "and the like",
+      "you name it, we have it"
+     ],
+     "dict": {
+      "en": "I've tried every diet going - you name it, I've tried it.",
+      "zh": "我尝试过各种节食方法——只要你说得出的，我都试过。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/are-prediction-markets-the-best-forecasting-tool-ever-or-just-another-casino/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/you-name-it"
+     }
+    },
+    {
+     "id": "2026-12-22-a-fool-s-errand",
+     "expr": "a fool's errand",
+     "core": "a fool's errand",
+     "def": "A task or endeavor that has little or no chance of succeeding and is therefore pointless.",
+     "quote": "The trial was not recorded, but that did not stop our producer, Zoe Chace, who's never one to shy away from a fool's errand.",
+     "quote_zh": "这场庭审没有留下录音，但这并没有挡住我们的制作人佐伊·蔡斯——她向来不怕接这种吃力不讨好的硬活。",
+     "source": "This American Life #891 · 得州抗议案庭审",
+     "note": "地道的 C2 文学与新闻习语，指“注定徒劳的苦差事”；原句中还连用了 never one to shy away from，整体带有幽默的自嘲与钦佩色彩。",
+     "scene": "在叙事写作、人物评价或讨论中形容某项几乎不可能成功却仍值得尝试的艰巨任务时使用。",
+     "synonyms": [
+      "a wild goose chase",
+      "a lost cause",
+      "a futile effort"
+     ],
+     "dict": {
+      "en": "It's a fool's errand trying to get Lena to join in anything.",
+      "zh": "想拉蕾娜参加什么活动根本就是徒劳。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.thisamericanlife.org/891/transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/fool-s-errand"
+     }
+    },
+    {
+     "id": "2026-12-22-pore-over",
+     "expr": "pore over",
+     "core": "pore over",
+     "def": "To read, study, or examine something very carefully and for a long time.",
+     "quote": "And with Hitler, we know from psychologists who have pored over his traits over time and looked at who he was over the course of his life, there’s always this question of, “Was he mad or bad?”",
+     "quote_zh": "就希特勒而言，从那些长期深入剖析他性格特征、审视其一生行迹的心理学家那里我们得知，人们一直存在这样一个疑问：“他究竟是疯了，还是本性邪恶？”",
+     "source": "Lex Fridman Podcast #483 · 犯罪心理与人性访谈",
+     "note": "高频 C2 短语动词，特指“聚精会神地研读、反复推敲或仔细审视”史料、档案或数据。注意拼写为 pore，切勿与 pour（倾倒）混淆。",
+     "scene": "在学术讨论、案情分析或书评中描述研究者深入细读一手资料或档案时使用。",
+     "synonyms": [
+      "scrutinize",
+      "delve into",
+      "study intently"
+     ],
+     "dict": {
+      "en": "She spends her evenings poring over textbooks.",
+      "zh": "她每天晚上都在研读课本。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://lexfridman.com/julia-shaw-transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/pore-over"
+     }
+    },
+    {
+     "id": "2026-12-22-for-public-consumption",
+     "expr": "for public consumption",
+     "core": "for public consumption",
+     "def": "Intended to be seen, heard, or read by the general public, often curated or filtered rather than candid.",
+     "quote": "So, if it’s for public consumption, how would you do that interview?",
+     "quote_zh": "那么，如果这场访谈是要公之于众的，你会如何去采访？",
+     "source": "Lex Fridman Podcast #483 · 犯罪心理与人性访谈",
+     "note": "地道高级搭配，意为“面向公众发布/供大众审视”，常隐含“经过包装、删改或刻意控制口径，与私下真实情况不同”的微妙讽刺或审慎态度。",
+     "scene": "在媒体传播、公关话术分析或探讨“台前叙事与幕后真相”的写作与讨论中使用。",
+     "synonyms": [
+      "for the general public",
+      "on the record"
+     ],
+     "dict": {
+      "en": "figures that are not for public consumption",
+      "zh": "不宜向公众公开的数据",
+      "src": "Longman · AI译"
+     },
+     "links": {
+      "source": "https://lexfridman.com/julia-shaw-transcript",
+      "dict": "https://www.ldoceonline.com/dictionary/for-general-public-private-etc-consumption"
+     }
+    },
+    {
+     "id": "2026-12-22-on-a-tangent",
+     "expr": "on a tangent",
+     "core": "on a tangent",
+     "def": "Digressing onto a different or only loosely related subject; used as a discourse marker to pivot briefly.",
+     "quote": "On a small tangent, I get to interview a bunch of folks that a large number of people consider evil.",
+     "quote_zh": "稍微岔开一下话题，我平时有机会采访到不少被大众视作“邪恶”的人物。",
+     "source": "Lex Fridman Podcast #483 · 犯罪心理与人性访谈",
+     "note": "源自几何“切线”的常用惯用语，常见搭配为 go off on a tangent（跑题/岔开话题）；此处用 On a small tangent, 引出顺带一提的插曲，是极自然的母语口语转折标记。",
+     "scene": "在播客对谈、课堂讲授或即兴发言中需要短暂偏离主线补充一个相关案例时使用。",
+     "synonyms": [
+      "as an aside",
+      "on a side note",
+      "digressing slightly"
+     ],
+     "dict": {
+      "en": "It's hard to get a firm decision out of him - he's always going off on a tangent.",
+      "zh": "很难从他那里得到一个明确的答复——他老是突然离题扯别的去了。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://lexfridman.com/julia-shaw-transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/go-off-on-a-tangent"
+     }
+    },
+    {
+     "id": "2026-12-22-usher-in",
+     "expr": "usher in",
+     "core": "ushered in",
+     "def": "to mark the beginning of something new, or introduce a new era, technology, or change with great expectation",
+     "quote": "No technology has ever delivered that. Many have been ushered in with that promise, none have delivered.",
+     "quote_zh": "没有任何一项技术兑现过这种承诺。许多技术都曾带着这样的承诺登场，却无一兑现。",
+     "source": "The Tim Ferriss Show · 谈AI时代与四小时工作制",
+     "note": "核心语义是“开启或迎来（新时代、新变化）”，在被动语态中常搭配 with that promise 等状语，带出“高调登场却未必兑现”的微妙反讽。常用于宏大叙事、科技史或社会评论。",
+     "scene": "适用于科技评论、历史对比或议论文开头，用来引出某种潮流的兴起或质疑技术乌托邦式的宣传。",
+     "synonyms": [
+      "herald",
+      "bring in",
+      "ring in"
+     ],
+     "dict": {
+      "en": "These changes could usher in a period of dramatic economic growth.",
+      "zh": "这些改变有可能开启一个经济急剧增长的时期。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/10/21/qa-with-tim-ai-4-hour-workweek-transcript/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/usher-in"
+     }
+    },
+    {
+     "id": "2026-12-22-as-such",
+     "expr": "as such",
+     "core": "as such",
+     "def": "in the exact or strict sense of the word, often used at the end of a negative clause to qualify an absolute claim",
+     "quote": "People didn’t starve. They didn’t lack things as such.",
+     "quote_zh": "人们并没有挨饿。严格来说，他们也谈不上缺吃少穿。",
+     "source": "Conversations with Tyler Ep. 279 · 谈东德日常生活与物质条件",
+     "note": "置于否定句句尾时表示“严格来说并非如此”，用于精准收窄否定的范围，避免把话说得太满。这是区分中级与近母语学术/知性表达的典型限定框架。",
+     "scene": "在历史分析、学术讨论或精密论证中，需要修正夸张印象、做出有分寸的局部否定时使用。",
+     "synonyms": [
+      "strictly speaking",
+      "per se",
+      "in the strict sense"
+     ],
+     "dict": {
+      "en": "We don't have a secretary as such, but we do have a student who comes in to do some filing.",
+      "zh": "我们没有真正意义上的秘书，不过确实有个学生来做些文件整理工作。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/katja-hoyer/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/such"
+     }
+    },
+    {
+     "id": "2026-12-22-bristle-against",
+     "expr": "bristle against",
+     "core": "bristle against",
+     "def": "to react with immediate irritation, resentment, or defensiveness toward a claim, label, or restriction",
+     "quote": "She bristled against that and said, “Look, this was 35 years of my life. I had experience there. It’s literally half of my life that you’re expecting me to forget or to somehow overcome.”",
+     "quote_zh": "她对此颇为抵触，说道：“听着，那是我人生中的35年，我在那里有实实在在的经历。那几乎占了我生命的一半，你们却指望我把它忘掉，或者设法去克服它。”",
+     "source": "Conversations with Tyler Ep. 279 · 谈默克尔的东德背景争议",
+     "note": "bristle 本义是动物受惊或发怒时毛发竖起，作动词搭配 against 或 at，形象传达“因被冒犯或被误解而本能地竖起防备、表示抵触”。画面感极强，远比 get angry 精准。",
+     "scene": "在人物专访、叙事写作或观点交锋中，刻画某人对外部标签、偏见或指责流露出克制而坚定的不满时使用。",
+     "synonyms": [
+      "take offense at",
+      "chafe at",
+      "recoil from"
+     ],
+     "dict": {
+      "en": "She bristled at the suggestion that she had in any way neglected the child.",
+      "zh": "人们认为她多少有点忽略了这孩子，这种看法使她很生气。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/katja-hoyer/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/bristle"
+     }
+    },
+    {
+     "id": "2026-12-22-have-no-business-doing-something",
+     "expr": "have no business doing something",
+     "core": "have no business",
+     "def": "to have no right, qualification, or justification to be doing something or to be in a particular situation",
+     "quote": "And I find myself just mostly hanging out in the math section. And I’m just opening up things and picking up things that I have no business picking up.",
+     "quote_zh": "我发现自己大多数时间都泡在数学区。我就那样随手翻开书，拿起那些以我当时的水平根本不该去碰的读物。",
+     "source": "Freakonomics Radio Sep 15, 2026 · 谈童年逛书店涉猎高深数学",
+     "note": "地道强口语与文学兼用结构，后接动名词（或介词短语），既可指“没资格/不该管某事”，也可像本句那样带点自嘲地表示“完全超出能力范围却硬去涉猎”。节奏感与表现力俱佳。",
+     "scene": "用于个人经历讲述、幽默自嘲或批评某人越界/力不从心时，让表达瞬间具备母语者质感。",
+     "synonyms": [
+      "have no right to",
+      "be out of one's depth",
+      "be ill-equipped to"
+     ],
+     "dict": {
+      "en": "You had no business reading my private letters.",
+      "zh": "你无权看我的私人信件。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/how-to-be-a-double-unicorn-with-john-urschel-better-in-person/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/have-no-business-doing"
+     }
+    },
+    {
+     "id": "2026-12-22-conflate-x-with-y",
+     "expr": "conflate x with y",
+     "core": "conflated with",
+     "def": "to combine or confuse two distinct ideas, concepts, or qualities as though they were the same thing",
+     "quote": "I think I’ve conflated your intelligence with your athleticism a little bit.",
+     "quote_zh": "我觉得自己有点把你的智力和你的运动天赋混为一谈了。",
+     "source": "Freakonomics Radio Sep 15, 2026 · 谈智力与运动天赋的刻板印象",
+     "note": "高频高阶辨析动词，指“把两件本不相同的事物混为一谈”。相较于普通的 confuse，conflate 更强调概念层面的错误归并，常带分析、纠偏或反思意味。",
+     "scene": "在学术辩论、批判性写作或深度访谈中，用于拆解常见误区、区分两个容易被捆绑评价的概念时使用。",
+     "synonyms": [
+      "confuse with",
+      "lump together",
+      "blur together"
+     ],
+     "dict": {
+      "en": "The issues of race and class are separate and should not be conflated.",
+      "zh": "种族问题和阶级问题是相互独立的，不应混为一谈。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://freakonomics.com/podcast/how-to-be-a-double-unicorn-with-john-urschel-better-in-person/",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/conflate"
+     }
+    },
+    {
+     "id": "2026-12-22-in-so-many-words",
+     "expr": "in so many words",
+     "core": "in so many words",
+     "def": "Explicitly, plainly, or effectively stating a point without ambiguity.",
+     "quote": "Yes, except now there is a challenge system, in which the batter, the pitcher, the catcher, they can basically throw a flag and say, in so many words, I think the umpire messed up.",
+     "quote_zh": "没错，但现在有了挑战机制：击球手、投手或捕手基本可以亮出信号，等于明说“我觉得裁判判错了”。",
+     "source": "This American Life #890 · 聊棒球机器裁判挑战机制",
+     "note": "常用于转述或概括他人的核心意思，既可指“直白明说”，也可在否定句（not in so many words）中表示“虽未明言但意思已到”。在口语和评论中作插入语能凸显“说白了就是……”的犀利感。",
+     "scene": "在写作或讨论中总结某项举动、政策或发言“实质上等于直言某事”时使用。",
+     "synonyms": [
+      "explicitly",
+      "to put it plainly",
+      "as good as"
+     ],
+     "dict": {
+      "en": "I told her, in so many words, to stop interfering.",
+      "zh": "我明确告诉她不要再干涉了。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.thisamericanlife.org/890/transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/in-so-many-words"
+     }
+    },
+    {
+     "id": "2026-12-22-ad-nauseam",
+     "expr": "ad nauseam",
+     "core": "ad nauseam",
+     "def": "To a tedious, excessive, or sickening degree through endless repetition.",
+     "quote": "Here, pleases, thank yous, excuse mes, weren't they always uttered ad nauseam from mouths of people who had already muscled past you?",
+     "quote_zh": "在这里，“请”“谢谢”“借过”这些词，不总是从那些早把你挤到一边的人嘴里没完没了地吐出来吗？",
+     "source": "This American Life #890 · 反思美式礼貌寒暄的空洞",
+     "note": "源自拉丁语（字面意为“直到令人作呕”），作状语修饰动词，带有强烈的批判或讽刺色彩，批判某种话语或行为泛滥成灾。英语高级写作与辩论中常用来替代枯燥的 over and over again。",
+     "scene": "在议论文或社会评论中批评某种空洞口号、套话或老生常谈被反复滥用时使用。",
+     "synonyms": [
+      "endlessly",
+      "to death",
+      "relentlessly"
+     ],
+     "dict": {
+      "en": "He talks ad nauseam about how clever his children are.",
+      "zh": "他喋喋不休地说着他的孩子们有多聪明，真是令人生厌。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.thisamericanlife.org/890/transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/ad-nauseam"
+     }
+    },
+    {
+     "id": "2026-12-22-hit-close-to-the-bone",
+     "expr": "hit close to the bone",
+     "core": "close to the bone",
+     "def": "Uncomfortably accurate or painfully touching upon a sensitive personal truth.",
+     "quote": "Still, it was not a question we often asked of each other. That sort of check-in hit too close to the bone.",
+     "quote_zh": "不过，这并不是我们母女俩常会互相问起的问题。那种关切太戳人心窝、太触及痛处了。",
+     "source": "This American Life #890 · 谈母女间回避的直白关切",
+     "note": "字面意为“割到骨头”，比喻批评、提问或事实戳中了最敏感、最脆弱的痛处，令人难以直面。常用搭配动词有 hit、cut 或 strike，句中加 too 更强调“刺痛感过强而选择回避”。",
+     "scene": "在人物剖析、心理讨论或文艺评论中描述某句话“一针见血却让人难堪或心痛”时使用。",
+     "synonyms": [
+      "hit a nerve",
+      "strike a raw nerve",
+      "cut deep"
+     ],
+     "dict": {
+      "en": "His comments were getting a bit close to the bone so I changed the subject.",
+      "zh": "他的话开始有点直戳痛处，所以我转移了话题。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://www.thisamericanlife.org/890/transcript",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/bone_1"
+     }
+    },
+    {
+     "id": "2026-12-22-by-way-of",
+     "expr": "by way of",
+     "core": "by way of advice",
+     "def": "Serving as a form of, or intended as, the specified thing.",
+     "quote": "But by way of advice, what advice would you give to people who consider not drinking?",
+     "quote_zh": "但作为建议，你会给那些考虑戒酒的人提些什么忠告呢？",
+     "source": "Lex Fridman Podcast #482 · 探讨戒酒与社交压力建议",
+     "note": "正式且凝练的介词短语，意为“作为……（如建议、说明、道歉、引入）”，后接抽象名词（如 advice、explanation、introduction）。用于长难句开头可优雅地引出话题转折，远比简单说 as 更有分量。",
+     "scene": "在正式访谈、演讲过渡或学术写作开头引出“作为解释/补充/建议”时使用。",
+     "synonyms": [
+      "as a form of",
+      "by means of",
+      "in the way of"
+     ],
+     "dict": {
+      "en": "He sent me some flowers by way of an apology.",
+      "zh": "他送一些花给我，表示道歉。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://lexfridman.com/pavel-durov-transcript",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/by-way-of"
+     }
+    },
+    {
+     "id": "2026-12-22-inflection-point",
+     "expr": "inflection point",
+     "core": "an inflection point",
+     "def": "A decisive turning point that triggers a major shift in trajectory or momentum.",
+     "quote": "And I know people are tired of hearing about all this AI stuff, but I think there’s been an inflection point in the last, I’d call it three weeks, that I am just really blown away by.",
+     "quote_zh": "我知道大家对各种 AI 话题都听腻了，但我觉得就在大概过去三周里出现了一个关键拐点，真的让我大受震撼。",
+     "source": "The Tim Ferriss Show · 谈近期AI助手发展的转折点",
+     "note": "借自数学“拐点”概念，在商业、科技与战略分析中指趋势发生质变、曲线陡然转向的关键节点。比普通的 turning point 更具趋势研判与分析专业感。",
+     "scene": "在行业分析、技术复盘或战略写作中研判“事物从量变走向质变的关键节点”时使用。",
+     "synonyms": [
+      "turning point",
+      "watershed moment",
+      "tipping point"
+     ],
+     "dict": {
+      "en": "It is believed that the industry is at an inflection point.",
+      "zh": "人们认为该行业正处于一个拐点。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/10/11/the-random-show-ai-super-assistants-boner-pills-dream-engineering-wizards-supplements-books-and-more-transcript/",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/inflection-point"
+     }
+    },
+    {
+     "id": "2026-12-22-connect-the-dots",
+     "expr": "connect the dots",
+     "core": "connect the dots",
+     "def": "To link scattered clues or facts together to grasp the bigger picture or act coherently.",
+     "quote": "It’s wild in that this is something where I never thought it would connect the dots in the way that it does.",
+     "quote_zh": "这很神奇，因为我从没想过它能以这样的方式把各处信息串联起来。",
+     "source": "The Tim Ferriss Show · 惊叹AI助手跨场景串联信息",
+     "note": "源自儿童连点成画游戏，指将孤立分散的信息碎片串联起来，洞察隐藏关联并形成完整认知或主动决策。在分析推理、商业洞察和科技讨论中极为常见，生动传神。",
+     "scene": "在推理分析、案例复盘或产品评测中，形容人或系统把零散线索整合成完整洞察时使用。",
+     "synonyms": [
+      "piece things together",
+      "put two and two together",
+      "join the dots"
+     ],
+     "dict": {
+      "en": "All the information is there in the article — you just need to connect the dots.",
+      "zh": "所有信息都在文章里了——你只需要把这些线索串联起来。",
+      "src": "Cambridge · AI译"
+     },
+     "links": {
+      "source": "https://tim.blog/2026/10/11/the-random-show-ai-super-assistants-boner-pills-dream-engineering-wizards-supplements-books-and-more-transcript/",
+      "dict": "https://dictionary.cambridge.org/dictionary/english/connect-the-dots"
+     }
+    },
+    {
+     "id": "2026-12-22-grind-it-out",
+     "expr": "grind it out",
+     "core": "grind it out",
+     "def": "To keep working relentlessly through tough, repetitive effort to achieve results.",
+     "quote": "He’s two doors down from me right now, almost 91 years old and still grinding it out because he wants to add value.",
+     "quote_zh": "他现在就在离我两扇门远的地方，快91岁了依然在埋头拼搏，因为他想继续创造价值。",
+     "source": "Conversations with Tyler Ep. 283 · 谈原则成长与家族传承",
+     "note": "短语动词，原指像磨坊一样持续碾磨，引申为“咬牙苦干、日复一日地拼命坚持”。在体育解说、创业与职场语境中极常见，突出不畏枯燥的韧劲。",
+     "scene": "在赞扬长期坚持、熬过艰难周期或形容高强度持续付出时使用。",
+     "synonyms": [
+      "plug away",
+      "slog through",
+      "keep at it"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://conversationswithtyler.com/episodes/chase-koch/"
+     }
+    },
+    {
+     "id": "2026-12-22-on-this-score",
+     "expr": "on this score",
+     "core": "on this score",
+     "def": "Regarding this particular point, issue, or matter under consideration.",
+     "quote": "And my hunch is that the archaeological evidence that we have on this score is ultimately misleading, because I think this: that probably for a very, very long time before the Sumerians, people in the world, the world of what we call the Middle East, were in contact.",
+     "quote_zh": "我的直觉是，我们在这一点上现有的考古证据归根结底具有误导性，因为我认为是这样的：早在苏美尔人之前很长很长一段时期里，我们如今称为中东的那片世界里的人们就已经彼此往来了。",
+     "source": "Lex Fridman Podcast #487 · 质疑文字起源考古定论",
+     "note": "较正式且典雅的话语衔接短语，意为“在这一点上/就这一问题而言”。常见于英式评论与深度访谈，用于精准收束当前论点。",
+     "scene": "在辩论、学术点评或长文写作中针对某一特定争点表态时使用。",
+     "synonyms": [
+      "in this respect",
+      "on this point",
+      "in this regard"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://lexfridman.com/irving-finkel-transcript"
+     }
+    },
+    {
+     "id": "2026-12-22-not-a-question-of-if-just-a-matter-of-when",
+     "expr": "not a question of if, just a matter of when",
+     "core": "a matter of when",
+     "def": "A framing used to assert that an outcome is inevitable and only its timing remains uncertain.",
+     "quote": "And it’s not a question of if they will be consumed. It is just a matter of when with respect to AI and other things.",
+     "quote_zh": "问题不在于它们会不会被吞噬，就AI和其他因素而言，这只是时间早晚的事。",
+     "source": "The Tim Ferriss Show · 预判AI对访谈播客的冲击",
+     "note": "通过“if（是否）”与“when（何时）”的对照修辞，干脆利落地表达某事必然发生、仅剩时间问题。常见变体为“not a matter of if, but when”，语气笃定且富有说服力。",
+     "scene": "在科技趋势预测、战略讨论或辩论写作中，强调某种转变不可避免时使用。",
+     "synonyms": [
+      "only a matter of time",
+      "inevitable",
+      "bound to happen"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://tim.blog/2026/11/12/qa-with-tim-how-to-get-unstuck-transcript/"
+     }
+    },
+    {
+     "id": "2026-12-22-take-a-stab-at",
+     "expr": "take a stab at",
+     "core": "take a stab at",
+     "def": "To make an informal or tentative attempt to do, solve, or try something.",
+     "quote": "there are many reasons therefore that I would love to experiment with this and let me know. I would really love to take a stab at it.",
+     "quote_zh": "因此我有很多理由想试试这个方向，大家也请告诉我你们的想法。我真的很想亲自试一把。",
+     "source": "The Tim Ferriss Show · 谈尝试即兴播客新形式",
+     "note": "地道口语与半正式表达，指在没有十足把握或首次尝试时“姑且一试、动手试试看”。比简单的“try”更生动自然，后接名词或动名词。",
+     "scene": "在日常讨论、团队头脑风暴或教学互动中，鼓励尝试新思路或主动请缨时使用。",
+     "synonyms": [
+      "have a crack at",
+      "give it a shot",
+      "have a go at"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://tim.blog/2026/11/12/qa-with-tim-how-to-get-unstuck-transcript/"
+     }
+    },
+    {
+     "id": "2026-12-22-x-if-not-y",
+     "expr": "X, if not Y",
+     "core": "if not in agreement",
+     "def": "A concessive rhetorical structure meaning \"on the level of X, though not necessarily going as far as Y\".",
+     "quote": "I’m nodding in sympathy, if not in agreement.",
+     "quote_zh": "我点头是出于共情，倒未必代表完全赞同。",
+     "source": "Freakonomics Radio Ep. 690 · 回应嘉宾过早卖公司的遗憾",
+     "note": "典型 C2 精准让步句式，用“if not”巧妙界定立场边界：承认前者（共情理解），同时保留对后者（观点赞同）的克制态度。语气得体老练，极富外交辞令感。",
+     "scene": "在商务谈判、学术辩论或主持访谈中，需要委婉表达“理解对方但并不认同”时使用。",
+     "synonyms": [
+      "though not necessarily",
+      "even if not"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://freakonomics.com/podcast/its-show-business-baby/"
+     }
+    },
+    {
+     "id": "2026-12-22-be-of-its-time",
+     "expr": "be of its time",
+     "core": "of its time",
+     "def": "to reflect the attitudes, beliefs, or conventions characteristic of a particular historical period",
+     "quote": "I should tell you that, because it's been over 20 years since this interview happened, you might notice some ideas about gender and some language that are of its time.",
+     "quote_zh": "我得先说明一下，由于这次采访已是20多年前的事，你可能会注意到其中一些关于性别的观念和措辞带有鲜明的时代印记。",
+     "source": "This American Life #893 · 谈旧访谈中的时代观念",
+     "note": "指观点、作品或语言带有特定时代的局限或印记，常用来客观铺垫“以今天的眼光看略显过时”的内容。语气克制委婉，既点出时代差异，又不至于全盘否定。",
+     "scene": "在教学评论历史文本、文化作品，或在讨论中为早期言论做客观铺垫时使用。",
+     "synonyms": [
+      "a product of its time",
+      "typical of its era"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://www.thisamericanlife.org/893/transcript"
+     }
+    },
+    {
+     "id": "2026-12-22-violate-the-sanctity-of",
+     "expr": "violate the sanctity of",
+     "core": "violate the sanctity of",
+     "def": "to infringe upon or undermine the sacredness, inviolability, or deeply held integrity of something",
+     "quote": "And it changes everything I know as my self. And it violates the sanctity of that understanding.",
+     "quote_zh": "它彻底改变了我所认知的“自我”，也打破了这种认知原本神圣不可侵犯的根基。",
+     "source": "This American Life #893 · 谈激素对自我的冲击",
+     "note": "极具书面与思辨色彩的动宾搭配，原指亵渎神圣事物，引申为破坏某种被奉为圭臬的信念、隐私或秩序。可用于严肃议论，也可略带张力地表达认知颠覆。",
+     "scene": "在撰写深度议论文、哲学或伦理讨论时，强调核心信念、隐私或原则遭到侵犯时使用。",
+     "synonyms": [
+      "infringe upon",
+      "desecrate",
+      "undermine the integrity of"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://www.thisamericanlife.org/893/transcript"
+     }
+    },
+    {
+     "id": "2026-12-22-linger-on",
+     "expr": "linger on",
+     "core": "linger on that",
+     "def": "to spend extra time dwelling on, examining, or discussing a particular topic or detail",
+     "quote": "Can you just linger on that and expand on it, what you mean, why physics is not enough to understand life, to understand mind, to understand intelligence?",
+     "quote_zh": "你能不能在这个问题上多停留一会儿并展开说说——你说的“仅靠物理学不足以理解生命、心智和智能”具体是什么意思？",
+     "source": "Lex Fridman Podcast #486 · 追问物理学局限",
+     "note": "原意为“逗留、徘徊”，用于谈话语境指“在一个话题上多停留片刻、不急于翻篇”。比 dwell on 更柔和中性，适合礼貌地请对方深入展开。",
+     "scene": "在访谈、研讨会或课堂提问中，想引导对方放慢节奏并深挖某个关键论点时使用。",
+     "synonyms": [
+      "dwell on",
+      "tarry over",
+      "elaborate on"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://lexfridman.com/michael-levin-2-transcript"
+     }
+    },
+    {
+     "id": "2026-12-22-no-pun-intended",
+     "expr": "no pun intended",
+     "core": "no pun intended",
+     "def": "An aside indicating that a wordplay or double meaning in what one just said was accidental rather than a deliberate joke.",
+     "quote": "Well, there’s a lot of pieces to it because, and no pun intended, I guess, ground beef has become a very staple product in the U.S.",
+     "quote_zh": "嗯，这里头门道很多——我可不是有意玩双关——我想说，牛肉馅在美国已经成了一种非常基础的主食食材。",
+     "source": "Freakonomics Radio Ep. 689 · 解释牛肉馅的复杂构成",
+     "note": "母语者高频使用的元话语插入语，当发言无意间撞上双关（如谈论碎牛肉时说 a lot of pieces）时，用它轻巧化解尴尬并展现语感敏锐度。多置于破折号、逗号间或句末。",
+     "scene": "在即兴演讲、播客访谈或轻松专栏写作中意识到措辞恰好构成双关时顺势点破使用。",
+     "synonyms": [
+      "pardon the pun"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://freakonomics.com/podcast/heres-why-your-hamburger-just-got-so-pricey/"
+     }
+    },
+    {
+     "id": "2026-12-22-for-one-s-part",
+     "expr": "for one's part",
+     "core": "for his part",
+     "def": "Used to introduce the specific reaction, stance, or role of a particular person or side in contrast to others.",
+     "quote": "For his part, Christos has largely admitted to the charges.",
+     "quote_zh": "至于克里斯托斯本人，他基本上已对这些指控供认不讳。",
+     "source": "This American Life Ep. 892 · 交代邻居涉谍案的回应",
+     "note": "高级新闻报道与议论文高频话语标记，意为“就他那一方而言”，用于把视角从他人叙述丝滑切换至当事人的态度或行动。比 as for him 更正式凝练。",
+     "scene": "在多方叙事、新闻综述或对比论证中切换陈述对象并交代某一方立场时使用。",
+     "synonyms": [
+      "as far as one is concerned",
+      "on one's side"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://www.thisamericanlife.org/892/transcript"
+     }
+    },
+    {
+     "id": "2026-12-22-give-someone-the-slip",
+     "expr": "give someone the slip",
+     "core": "give him the slip",
+     "def": "To successfully evade or escape from someone who is following, watching, or trying to catch you.",
+     "quote": "I'd given her the slip, only to find myself arriving in the airport, which is a perfect place if you're imagining international espionage-- people from all over the globe, flights from Istanbul, Vienna, Doha, strange tongues, faces, and people.",
+     "quote_zh": "我甩掉了她，结果却发现自己来到了机场——对于幻想国际谍战的人来说，这简直是绝佳的舞台：来自世界各地的人，飞往伊斯坦布尔、维也纳、多哈的航班，陌生的语言、面孔与人群。",
+     "source": "This American Life Ep. 892 · 讲述妄想被跟踪的经历",
+     "note": "地道的高阶口语与叙事习语，意为“甩掉跟踪或趁人不备溜走”，比 shake off someone 更具画面感与谍战/悬疑叙事色彩。注意其后常可接 only to find 等转折结构引出意外结果。",
+     "scene": "在故事讲述、悬疑写作或幽默回忆中描述自己设法摆脱某人尾随或纠缠时使用。",
+     "synonyms": [
+      "shake someone off",
+      "evade someone",
+      "elude someone"
+     ],
+     "dict": null,
+     "links": {
+      "source": "https://www.thisamericanlife.org/892/transcript"
+     }
+    }
+   ]
+  },
+  {
+   "type": "written",
+   "slot": "morning",
+   "items": [
+    {
+     "id": "2026-12-22-take-issue-with",
+     "expr": "take issue with",
+     "core": "take issue with",
+     "def": "To strongly disagree with, criticize, or object to something.",
+     "quote": "Both took particular issue with the Match Act, which pushes allies to align chipmaking equipment restrictions with the US.",
+     "quote_zh": "双方尤其对《匹配法案》提出异议，该法案敦促盟友在芯片制造设备出口限制上与美国保持一致。",
+     "source": "BBC News · 美通过AI芯片出口管制法案",
+     "note": "表示对某项决定、观点或条款提出明确异议或强烈反对，语体正式克制。常在 issue 前加 particular、serious 等形容词来强化反对程度。",
+     "scene": "在议论文反驳、政策辩论或商务谈判中礼貌而坚定地表达反对立场时使用。",
+     "synonyms": [
+      "object to",
+      "dispute",
+      "contest"
+     ],
+     "dict": {
+      "en": "I took issue with him over his interpretation of the instructions.",
+      "zh": "我不赞同他对命令的理解。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.bbc.com/news/articles/ckq66r34m9z0o",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/issue"
+     }
+    },
+    {
+     "id": "2026-12-22-run-counter-to",
+     "expr": "run counter to",
+     "core": "run counter to",
+     "def": "To conflict with or contradict a principle, expectation, or goal.",
+     "quote": "The European Council said in a statement that the \"extraterritorial export control measures\" in it run counter to shared goals of \"ensuring economic security and preventing technological leakage\".",
+     "quote_zh": "欧洲理事会在一份声明中表示，其中包含的“域外出口管制措施”与“确保经济安全及防止技术泄露”的共同目标背道而驰。",
+     "source": "BBC News · 美通过AI芯片出口管制法案",
+     "note": "意为“与……背道而驰/相抵触”，比单纯说 oppose 或 conflict with 更具书面论证质感。主语多为抽象名词如政策、举措、趋势或证据。",
+     "scene": "在学术写作、政策分析或批判性讨论中指出某做法违背既定原则或共识时使用。",
+     "synonyms": [
+      "go against",
+      "contradict",
+      "fly in the face of"
+     ],
+     "dict": {
+      "en": "Bob's decision not to take the job ran counter to his family's expectations.",
+      "zh": "鲍勃决定不接受这份工作，这与他家人的期望背道而驰。",
+      "src": "Cambridge · AI译"
+     },
+     "links": {
+      "source": "https://www.bbc.com/news/articles/ckq66r34m9z0o",
+      "dict": "https://dictionary.cambridge.org/dictionary/english/run-counter-to"
+     }
+    },
+    {
+     "id": "2026-12-22-deflect-blame-onto",
+     "expr": "deflect blame onto",
+     "core": "deflect blame",
+     "def": "To avoid taking responsibility for a mistake or failure by shifting fault onto someone or something else.",
+     "quote": "While pushing back on allegations that he was slow to blacklist Megaspeed, Lutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes and deflected blame onto other officials.",
+     "quote_zh": "卢特尼克在驳斥其迟缓将 Megaspeed 列入黑名单的指控时，承认芯片“走私确实存在”，但坚称自己一直致力于堵住漏洞，并将责任推给了其他官员。",
+     "source": "BBC News · 美通过AI芯片出口管制法案",
+     "note": "指通过转移焦点把责任或指责推给他人，隐含“回避自身失职”的批判色彩。常见搭配为 deflect blame/criticism onto sb。",
+     "scene": "在复盘问责、新闻评论或职场沟通分析中精准点出某人“甩锅/转移视线”时使用。",
+     "synonyms": [
+      "shift blame onto",
+      "pass the buck to"
+     ],
+     "dict": {
+      "en": "She sought to deflect criticism by blaming her family.",
+      "zh": "她试图通过归咎于家人来转移批评。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://www.bbc.com/news/articles/ckq66r34m9z0o",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/deflect"
+     }
+    },
+    {
+     "id": "2026-12-22-notwithstanding",
+     "expr": "notwithstanding",
+     "core": "that notwithstanding",
+     "def": "In spite of or regardless of something just mentioned, placed formally after the noun phrase.",
+     "quote": "Narratives over the crackdown notwithstanding, subsequent foreign and domestic shocks have posed fundamental questions to the sustainability of the Islamic Republic.",
+     "quote_zh": "尽管外界对镇压行动说法不一，但随后接连发生的内外冲击仍对伊朗伊斯兰共和国的可持续性提出了根本性质疑。",
+     "source": "The Conversation 2026-12-21 · 伊朗抗议周年与政权韧性",
+     "note": "此处作后置介词置于名词短语之后，意为“尽管存在……”，是极地道的高级书面让步结构。比句首使用 despite 更显紧凑老练，常见于政论与法律文本。",
+     "scene": "在高级写作开篇或转折段落中简要承认前情并迅速切入核心论点时使用。",
+     "synonyms": [
+      "despite",
+      "in spite of",
+      "regardless of"
+     ],
+     "dict": {
+      "en": "Injuries notwithstanding, the team won the semifinal.",
+      "zh": "尽管队员有伤病，球队还是在半决赛中获胜。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/notwithstanding"
+     }
+    },
+    {
+     "id": "2026-12-22-one-s-days-are-numbered",
+     "expr": "one's days are numbered",
+     "core": "days are numbered",
+     "def": "Used to say that someone or something will not exist, survive, or stay in power much longer.",
+     "quote": "A year ago, the shutters coming down in Tehran’s Grand Bazaar were read by many as a sign that the Islamic Republic’s days were numbered.",
+     "quote_zh": "一年前，德黑兰大巴扎商户拉下卷帘门停业，曾被许多人解读为伊朗伊斯兰共和国气数已尽的信号。",
+     "source": "The Conversation 2026-12-21 · 伊朗抗议周年与政权韧性",
+     "note": "形象习语，意为“来日无多、气数已尽”，既可指政权、制度或行业即将终结，也可指职位岌岌可危。多用于客观评估颓势或带有警示意味的评论。",
+     "scene": "在商业趋势分析、时政评论或历史叙事中描述某事物看似濒临终结时使用。",
+     "synonyms": [
+      "be on its last legs",
+      "be doomed"
+     ],
+     "dict": {
+      "en": "The latest opinion polls suggest that his days as leader are numbered.",
+      "zh": "最新的民意调查表明他在领导者的位置上坐不了多久了。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/days-are-numbered"
+     }
+    },
+    {
+     "id": "2026-12-22-from-some-quarters",
+     "expr": "from some quarters",
+     "core": "from some quarters",
+     "def": "From certain groups, sources of opinion, or sections of society.",
+     "quote": "The large-scale protests resolved little, despite predictions from some quarters that the government would fall.",
+     "quote_zh": "尽管某些方面曾预测政府将会垮台，但大规模抗议并未解决多少实质问题。",
+     "source": "The Conversation 2026-12-21 · 伊朗抗议周年与政权韧性",
+     "note": "用 quarters 指代特定群体、业界或舆论阵营，意为“来自某些方面/部分人士”，避免重复使用 some people。可灵活替换为 in some quarters 或 from all quarters。",
+     "scene": "在学术论文、深度报道或观点综述中概括“部分舆论/某些圈子”的看法时使用。",
+     "synonyms": [
+      "in certain circles",
+      "from certain observers"
+     ],
+     "dict": {
+      "en": "There is a feeling in certain/some quarters (= some people consider) that a change is needed.",
+      "zh": "有些人认为需要进行一次变革。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/quarter"
+     }
+    },
+    {
+     "id": "2026-12-22-bear-fruit",
+     "expr": "bear fruit",
+     "core": "bear fruit",
+     "def": "To produce positive, successful, or tangible results after sustained effort.",
+     "quote": "Since Trump took office a second time in 2025, the Justice Department has attempted to prosecute Comey at least three times, but none of these attempts have yet borne fruit.",
+     "quote_zh": "自特朗普于2025年开启第二任期以来，司法部已至少三次试图起诉科米，但这些尝试至今均未取得成效。",
+     "source": "Vox 2026-12-21 · 美司法部起诉科米受挫",
+     "note": "书面质感极强的隐喻习语，意为“结出硕果、取得成效”，过去分词作 borne（不可误拼为 born）。常用于否定句（none ... have borne fruit）或评估长期投入的回报。",
+     "scene": "在总结研究进展、改革举措或谈判努力是否见效的书面汇报与演讲中使用。",
+     "synonyms": [
+      "pay off",
+      "yield results",
+      "come to fruition"
+     ],
+     "dict": {
+      "en": "Eventually her efforts bore fruit and she got the job she wanted.",
+      "zh": "最终她的努力有了结果，她得到了想要的工作。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.vox.com/policy/515266/donald-trump-james-comey-contempt-justice-department",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/bear-fruit"
+     }
+    },
+    {
+     "id": "2026-12-22-seal-someone-s-fate",
+     "expr": "seal someone's fate",
+     "core": "sealed their fate",
+     "def": "to make a negative outcome or failure unavoidable for someone",
+     "quote": "Along with the Czech painter František Kupka’s widely reproduced, caricatured drawing in 1909, it sealed Neanderthals’ fate.",
+     "quote_zh": "连同捷克画家弗朗蒂谢克·库普卡 1909 年那幅广为流传的漫画式素描一起，它彻底注定了尼安德特人的命运。",
+     "source": "Aeon · 尼安德特人科学史",
+     "note": "字面义为“给命运盖上封缄”，修辞上带有宿命感与不可逆转的戏剧张力，常用于叙述关键转折点。多接负面结局，也可用被动语态 one's fate is sealed。",
+     "scene": "在历史叙事、案例复盘或口语评价某决定导致不可挽回的后果时使用。",
+     "synonyms": [
+      "spell doom for",
+      "decide one's destiny"
+     ],
+     "dict": {
+      "en": "From the moment she stepped into the busy road her fate was sealed.",
+      "zh": "在她走上那条繁忙的道路时，她的命运就注定了。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/seal-fate"
+     }
+    },
+    {
+     "id": "2026-12-22-run-counter-to-something",
+     "expr": "run counter to something",
+     "core": "run counter to",
+     "def": "to oppose, contradict, or go against an established trend, belief, or principle",
+     "quote": "Kurtén’s novel anticipated and contributed to new evolutionary claims about the recent origins of Homo sapiens, but his sympathetic and humane treatment of Neanderthals ran counter to a growing scientific consensus that, once again, demoted them to subhuman status.",
+     "quote_zh": "库尔滕的小说预见并推动了关于智人晚近起源的新演化论主张，但他对尼安德特人充满同情与人性的刻画，却与当时再度将他们贬为亚人类地位的科学共识背道而驰。",
+     "source": "Aeon · 尼安德特人科学史",
+     "note": "比单纯的 oppose 或 be against 更具书面感与客观分析色彩，强调观点、证据或趋势与主流方向背道而驰。常与 consensus、conventional wisdom、logic 等词搭配。",
+     "scene": "在辩论、文献综述或高阶议论文写作中，用来引出与主流共识或直觉相反的立场时使用。",
+     "synonyms": [
+      "fly in the face of",
+      "go against",
+      "be at odds with"
+     ],
+     "dict": {
+      "en": "Bob's decision not to take the job ran counter to his family's expectations.",
+      "zh": "鲍勃决定不接受这份工作，这与他家人的期望背道而驰。",
+      "src": "Cambridge · AI译"
+     },
+     "links": {
+      "source": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "dict": "https://dictionary.cambridge.org/dictionary/english/run-counter-to"
+     }
+    },
+    {
+     "id": "2026-12-22-make-something-palatable-to-someone",
+     "expr": "make something palatable to someone",
+     "core": "make it palatable",
+     "def": "to present or adjust an idea, policy, or decision so that people are willing to accept it",
+     "quote": "To keep costs manageable for the state and make it palatable to legislators, the new state program only covered bare-bones internet: 10 Mbps.",
+     "quote_zh": "为了让州政府承担得起成本并使法案更容易被议员接受，这项新的州立计划最初只涵盖最基础的 10 兆宽带服务。",
+     "source": "ProPublica · 阿拉斯加校园网补贴",
+     "note": "palatable 本义为“美味可口的”，引申到政经与商务语境中，暗含“把原本难以下咽的条件包装得让对方勉强接受”。常与 make/render 搭配，带有微妙的说服或妥协色彩。",
+     "scene": "在分析政策游说、商业谈判或向上汇报妥协方案时使用。",
+     "synonyms": [
+      "sugarcoat something for",
+      "make something acceptable to"
+     ],
+     "dict": {
+      "en": "Some of the dialogue has been changed to make it more palatable to an American audience.",
+      "zh": "部分对白已作了修改，以使其更容易被美国观众接受。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/palatable"
+     }
+    },
+    {
+     "id": "2026-12-22-on-a-whim",
+     "expr": "on a whim",
+     "core": "on a whim",
+     "def": "because of a sudden, impulsive desire without careful planning or a serious reason",
+     "quote": "Ben Collins took over The Onion basically on a whim.",
+     "quote_zh": "本·柯林斯接手《洋葱报》基本上是一时兴起。",
+     "source": "The New Yorker December 21, 2026 · 洋葱报新掌门人专访",
+     "note": "精准传达“一时兴起、心血来潮”，常与看似重大的人生或商业决定形成反差，增添叙事的戏剧感。既可作状语修饰动作，也常与 act/do/buy 连用。",
+     "scene": "在讲故事、人物专访或日常口语中解释某人毫无预谋却做出大胆举动时使用。",
+     "synonyms": [
+      "on impulse",
+      "on the spur of the moment"
+     ],
+     "dict": {
+      "en": "We booked the trip on a whim.",
+      "zh": "我们一冲动就预订了假日游。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/whim"
+     }
+    },
+    {
+     "id": "2026-12-22-be-in-no-position-to-do-something",
+     "expr": "be in no position to do something",
+     "core": "in no position to",
+     "def": "completely unable or unauthorized to do something because of one's current circumstances",
+     "quote": "As an unemployed writer, Collins was in no position to fund the purchase, but he found allies.",
+     "quote_zh": "作为一名失业作家，柯林斯当时根本没有财力出资完成这笔收购，但他找到了志同道合的盟友。",
+     "source": "The New Yorker December 21, 2026 · 洋葱报新掌门人专访",
+     "note": "用否定名词短语 in no position 替代简单的 couldn't，语气更克制客观且富有分寸感，精准点出受限于处境或资质而“无力/无权做某事”。常用于客观交代背景限制。",
+     "scene": "在分析资源受限的处境、婉拒请求或撰写人物传记转折时使用。",
+     "synonyms": [
+      "have no means to",
+      "be ill-equipped to"
+     ],
+     "dict": {
+      "en": "I'm not in a position to reveal any of the details of the project at present.",
+      "zh": "我目前不能披露这个计划的任何细节。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/position"
+     }
+    },
+    {
+     "id": "2026-12-22-one-up-someone-or-something",
+     "expr": "one-up someone or something",
+     "core": "one up",
+     "def": "to outdo or gain an advantage over someone or something by doing something more extreme or clever",
+     "quote": "Usually, the writers succeed in slightly one-upping reality, as in a 2024 headline that ran after Texas had outlawed abortion: “Texas Bans Sale of Luggage to Pregnant Women.”",
+     "quote_zh": "通常情况下，作者们总能在荒诞感上比现实略胜一筹，比如 2024 年得克萨斯州禁止堕胎后他们拟定的标题：“得州禁止向孕妇出售行李箱。”",
+     "source": "The New Yorker December 21, 2026 · 洋葱报新掌门人专访",
+     "note": "由扑克或游戏计分衍生的地道及物动词，意为“比……更胜一筹”或“在荒诞/精彩程度上压过对方”，兼具口语鲜活度与文体表现力。常带一点调侃或竞争意味。",
+     "scene": "在评论竞争对手较劲、讽刺现实比虚构更离谱，或日常聊他人爱攀比时使用。",
+     "synonyms": [
+      "outdo",
+      "go one better than",
+      "top"
+     ],
+     "dict": {
+      "en": "They were trying to one-up each other over who had had the worst year.",
+      "zh": "他们试图在这一年谁最惨的比拼上压对方一头。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/one-up"
+     }
+    },
+    {
+     "id": "2026-12-22-waive-one-s-right-to",
+     "expr": "waive one's right to",
+     "core": "waive the right to",
+     "def": "to voluntarily give up a legal or official entitlement, privilege, or claim",
+     "quote": "Joanne, 49, who waived her right to anonymity, told a crowd outside court afterwards: \"It can never be reasonable to believe a woman consented because of her husband's words and actions.\"",
+     "quote_zh": "49岁的乔安妮放弃了匿名权，她在庭后向法院外的人群表示：“仅仅因为丈夫的言行就认定女性表示了同意，这在任何情况下都站不住脚。”",
+     "source": "BBC News · 庭审量刑与受害者发声报道",
+     "note": "正式且偏法律语体的核心搭配，意为“自愿放弃……的权利”。常见宾语包括 anonymity、a hearing、compensation 等，比普通的 give up 更具庄重感和程序性。",
+     "scene": "在新闻报道解读、法律伦理讨论或正式议论文中阐述当事人主动放弃某项法定权利时使用。",
+     "synonyms": [
+      "forgo one's right to",
+      "relinquish one's right to"
+     ],
+     "dict": {
+      "en": "She waived her right to a lawyer.",
+      "zh": "她放弃了请律师的权利。",
+      "src": "Longman · AI译"
+     },
+     "links": {
+      "source": "https://www.bbc.com/news/articles/ck5yypl4ydgro",
+      "dict": "https://www.ldoceonline.com/dictionary/waive"
+     }
+    },
+    {
+     "id": "2026-12-22-no-fewer-than",
+     "expr": "no fewer than",
+     "core": "no fewer than",
+     "def": "used to emphasize that a specific countable number is surprisingly or impressively large",
+     "quote": "The judge said Joanne Young had been observed and recorded in her own home and other places no fewer than 200 times.",
+     "quote_zh": "法官表示，乔安妮·杨在自己家中及其他场所遭到偷窥和录像的次数不少于200次。",
+     "source": "BBC News · 庭审量刑与受害者发声报道",
+     "note": "书面语中用于修饰可数名词复数，强调数量之多令人震惊或超出预期，语用效果接近“足足有……之多”。注意与修饰不可数名词或程度的 no less than 区分。",
+     "scene": "在数据分析写作、调查报道或论证陈述中，需要用精准且克制的语气突出某个惊人数字时使用。",
+     "synonyms": [
+      "at least",
+      "as many as"
+     ],
+     "dict": {
+      "en": "No fewer than five hundred delegates attended the conference.",
+      "zh": "多达500名代表出席了大会。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.bbc.com/news/articles/ck5yypl4ydgro",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/no-fewer-than"
+     }
+    },
+    {
+     "id": "2026-12-22-plumb-the-depths-of",
+     "expr": "plumb the depths of",
+     "core": "plumb the depths",
+     "def": "to reach the lowest, most extreme, or most degraded level of something, especially morality or despair",
+     "quote": "Though Philip Young was a \"loving husband and father\" by day, Saini said that by night, he was a \"serial sex offender\" who \"plumbed the depths of online depravity\".",
+     "quote_zh": "赛尼法官指出，尽管菲利普·杨在白天是一名“慈爱的丈夫和父亲”，但到了夜晚，他却是一名“连环性犯罪者”，在网络堕落的泥潭中“滑向了最深渊”。",
+     "source": "BBC News · 庭审量刑与受害者发声报道",
+     "note": "源自“用铅锤测量水深”的书面隐喻，意为“沦落到……的最低谷”或“触及……的底线”。多用于严肃评论、司法评述或文学写作中，带有强烈的道德谴责或悲怆色彩。",
+     "scene": "在撰写人物评论、社会议题分析或文学赏析时，用来强烈刻画道德沦丧或情绪跌入谷底的极端状态。",
+     "synonyms": [
+      "sink to the lowest level of",
+      "hit rock bottom"
+     ],
+     "dict": {
+      "en": "Roy plumbed the depths of despair when his wife left him.",
+      "zh": "妻子离开他之后，罗伊陷入了绝望的深渊。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.bbc.com/news/articles/ck5yypl4ydgro",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/plumb-the-depths"
+     }
+    },
+    {
+     "id": "2026-12-22-stem-the-flow-of",
+     "expr": "stem the flow of",
+     "core": "stem the flow of",
+     "def": "to stop or slow down the movement, supply, or spread of something undesirable",
+     "quote": "Meanwhile, Amnesty International has reported that a decades-old arms embargo by the United Nations Security Council has failed to stem the flow of money and arms from China, Russia, Turkey and the UAE.",
+     "quote_zh": "与此同时，国际特赦组织报告称，联合国安理会实施数十年的武器禁运未能遏制来自中国、俄罗斯、土耳其和阿联酋的资金与武器流入。",
+     "source": "The Conversation 2026-12-17 · 联合国秘书长遴选与苏丹局势",
+     "note": "高阶政经与学术写作中的经典动宾搭配，stem 作动词指“遏制、堵住”，常与 flow、tide、spread 搭配。相比 stop，它更强调对持续涌入或蔓延之势进行强力阻截。",
+     "scene": "在政策分析、国际关系讨论或议论文写作中，探讨如何遏制资金、武器、人才或危机蔓延趋势时使用。",
+     "synonyms": [
+      "curb the flow of",
+      "stem the tide of",
+      "halt the influx of"
+     ],
+     "dict": {
+      "en": "She tied a handkerchief around the wound to stem the flow of blood.",
+      "zh": "她用手帕系住伤口来止血。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/stem"
+     }
+    },
+    {
+     "id": "2026-12-22-double-down-on",
+     "expr": "double down on",
+     "core": "double down on",
+     "def": "to strengthen one's commitment to a risky or controversial stance rather than backing down under pressure",
+     "quote": "She doubled down on this position later in an interview with CNN’s Anderson Cooper in July 2024, calling allegations of the UAE’s provision of anti-tank missiles and drones to the RSF as “categorically untrue.”",
+     "quote_zh": "2024年7月，她在接受美国有线电视新闻网主持人安德森·库珀采访时进一步重申并强化了这一立场，称关于阿联酋向快速支援部队提供反坦克导弹和无人机的指控“绝对失实”。",
+     "source": "The Conversation 2026-12-17 · 联合国秘书长遴选与苏丹局势",
+     "note": "源自赌博术语，意为“加倍下注”，在现代政论与商业英语中高频用于表示“面对质疑非但不退让，反而更加强硬地坚持原有立场”。常带有“孤注一掷或固执己见”的微妙评价色彩。",
+     "scene": "在时事评论、辩论复盘或商业策略分析中，描述某方在争议压力下反而强化既有主张时使用。",
+     "synonyms": [
+      "dig in one's heels on",
+      "reiterate firmly"
+     ],
+     "dict": {
+      "en": "The former president has doubled down on his allegations of election fraud.",
+      "zh": "这位前总统更加强硬地坚持其关于选举舞弊的指控。",
+      "src": "Oxford Learner's · AI译"
+     },
+     "links": {
+      "source": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
+      "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/double-down"
+     }
+    },
+    {
+     "id": "2026-12-22-a-litmus-test",
+     "expr": "a litmus test",
+     "core": "litmus test",
+     "def": "a decisive single indicator or event that reveals the true nature, commitment, or validity of someone or something",
+     "quote": "In an effort to deflect criticism of her candidacy, Nusseibeh has said that her focus as U.N. chief would be to end the conflict, adding that the humanitarian crisis represented a “litmus test” for the next U.N. chief.",
+     "quote_zh": "为平息外界对其参选资格的质疑，努赛贝表示，她担任联合国秘书长后的工作重心将是结束该冲突，并补充称这场人道主义危机是检验下任联合国秘书长的“试金石”。",
+     "source": "The Conversation 2026-12-17 · 联合国秘书长遴选与苏丹局势",
+     "note": "原指化学中的“石蕊试纸测试”，引申为检验立场、诚意或能力高下的“试金石”或“关键检验标准”。常见搭配为 serve as / represent / pass a litmus test (for...)。",
+     "scene": "在高级写作或公共政策讨论中，用来将某个具体议题定位为衡量领导力、价值观或政策成败的决定性标准。",
+     "synonyms": [
+      "acid test",
+      "benchmark",
+      "touchstone"
+     ],
+     "dict": {
+      "en": "The president's policy on abortion is regarded as a litmus test of his views on women's rights.",
+      "zh": "总统在堕胎问题上所采取的政策表明他对女性权利的总体看法。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/litmus-test"
+     }
+    },
+    {
+     "id": "2026-12-22-right-off-the-bat",
+     "expr": "right off the bat",
+     "core": "right off the bat",
+     "def": "immediately from the very beginning, without delay or hesitation",
+     "quote": "Sen. Elissa Slotkin (D-MI) has released an AI plan that includes a “Joint Select Committee on AI” designed to move quickly on the issue, and she wants to pause “frontier” AI models, data center development, and exports of advanced AI chips right off the bat.",
+     "quote_zh": "密歇根州民主党参议员埃莉萨·斯洛特金发布了一项人工智能计划，其中包括设立“人工智能联合特别委员会”以迅速推进该议题，她希望一上来就暂停“前沿”人工智能模型、数据中心建设以及先进人工智能芯片的出口。",
+     "source": "Vox 2026-12-21 · AI监管护栏与安全时评简报",
+     "note": "源自棒球击球动作的地道习语，意为“一上来就、立刻、从一开始”。兼具生动感与干脆利落的节奏感，在北美媒体评论和高级口语中极为常见。",
+     "scene": "在口语陈述、商业方案汇报或政经评论中，强调某项举措需要第一时间毫不拖延地执行时使用。",
+     "synonyms": [
+      "right away",
+      "from the outset",
+      "straight out of the gate"
+     ],
+     "dict": {
+      "en": "You can't expect to be accepted in a new town right off the bat.",
+      "zh": "你不能期望刚到一个新的城镇就立刻被人们接受。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.vox.com/today-explained-newsletter/515222/ai-guardrails-timothee-chalamet-snl",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/right-off-the-bat"
+     }
+    },
+    {
+     "id": "2026-12-22-proof-positive",
+     "expr": "proof positive",
+     "core": "proof positive",
+     "def": "clear, undeniable, and conclusive evidence confirming a fact or claim",
+     "quote": "As Caitlin reported last week, 2026’s “word of the year” candidates are proof positive that we all had AI on the mind this year, and we didn’t feel good about it.",
+     "quote_zh": "正如凯特琳上周报道的那样，2026年“年度词汇”的候选词就是确凿的证据，表明我们今年满脑子想的都是人工智能，而且对此并不感到乐观。",
+     "source": "Vox 2026-12-21 · AI监管护栏与安全时评简报",
+     "note": "形容词后置的经典正式搭配（类似 time immemorial），意为“确凿无疑的铁证”。比单纯的 clear proof 更有修辞分量和书面权威感，常后接 that 从句。",
+     "scene": "在议论文论证或媒体评论中，用某个现象作为“铁证”来强力支撑前文判断时使用。",
+     "synonyms": [
+      "irrefutable proof",
+      "conclusive evidence"
+     ],
+     "dict": {
+      "en": "The strength of reaction to the article is proof positive that this is a very important issue.",
+      "zh": "对这篇文章反应的强烈程度表明这个问题很重要。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.vox.com/today-explained-newsletter/515222/ai-guardrails-timothee-chalamet-snl",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/proof-positive"
+     }
+    },
+    {
+     "id": "2026-12-22-on-its-face",
+     "expr": "on its face",
+     "core": "on its face",
+     "def": "judging only by outward appearance or initial impression, before deeper scrutiny",
+     "quote": "Specifically, according to OpenAI, agents running on one of the company’s internal models got married, created a “daughter,” and wrote music and poetry — all of which might sound benign or even wholesome on its face, but which suggests an uncomfortable degree of autonomy for the agents.",
+     "quote_zh": "具体而言，据 OpenAI 称，运行在该公司某内部模型上的智能体居然结了婚、创造了“女儿”，还创作了音乐和诗歌——这一切表面上听起来或许无害甚至颇为温情，实则反映出智能体已具备令人不安的自主性。",
+     "source": "Vox 2026-12-21 · AI监管护栏与安全时评简报",
+     "note": "极佳的让步与思辨话语标记，意为“从表面上看、乍看之下”（英式亦常用 on the face of it）。典型句式为“might sound/seem X on its face, but...”，用于先退一步承认表象，再转折揭示深层隐患。",
+     "scene": "在批判性写作、科技伦理讨论或口语辩论中，用来搭建“表象温和—实质堪忧”的转折论证框架。",
+     "synonyms": [
+      "on the face of it",
+      "at first glance",
+      "ostensibly"
+     ],
+     "dict": {
+      "en": "On its face, such an idea might seem odd.",
+      "zh": "从表面上看，这样的想法可能会显得有些奇怪。",
+      "src": "Cambridge · AI译"
+     },
+     "links": {
+      "source": "https://www.vox.com/today-explained-newsletter/515222/ai-guardrails-timothee-chalamet-snl",
+      "dict": "https://dictionary.cambridge.org/dictionary/english/on-the-face-of-it"
+     }
+    },
+    {
+     "id": "2026-12-22-insofar-as",
+     "expr": "insofar as",
+     "core": "only insofar as",
+     "def": "to the degree or extent that (often used to narrow or qualify a claim)",
+     "quote": "Depending on the storyteller, people outside of Europe were either ignored entirely as significant historical actors, such as in Maurice Dobb’s work, or depicted as failures who were noteworthy only insofar as they amplified European accomplishments, as in Landes’s writings.",
+     "quote_zh": "视讲述者的视角而定，欧洲以外的人群要么像在莫里斯·多布的著作中那样作为重要历史行动者被完全忽略，要么像在兰德斯的笔下那样，被描绘成只有在衬托欧洲成就时才值得一谈的失败者。",
+     "source": "Aeon · 重审全球资本主义与亚洲角色",
+     "note": "意为“仅仅在……的限度内/就……而言”，常与 only 连用，在学术与政论写作中用来精准限定或削弱前文的评价标准。比普通的 as long as 更书面、更强调“程度边界”。",
+     "scene": "在学术写作、历史评述或深度讨论中需要严谨界定因果范围或批评单一视角时使用。",
+     "synonyms": [
+      "to the extent that",
+      "inasmuch as"
+     ],
+     "dict": {
+      "en": "The research suggests that the drug will be successful, in so far as one can draw conclusions from such a small sample size.",
+      "zh": "这项研究表明这种药物将会有效，至少就如此小的样本量所能得出的结论而言是这样。",
+      "src": "Longman · AI译"
+     },
+     "links": {
+      "source": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "dict": "https://www.ldoceonline.com/dictionary/in-so-far-as-insofar-as-in-as-far-as"
+     }
+    },
+    {
+     "id": "2026-12-22-on-the-back-of",
+     "expr": "on the back of",
+     "core": "on the back of",
+     "def": "using an existing achievement, resource, or base as the foundation or momentum for something else",
+     "quote": "They built universalising theories on the back of that very limited empirical sample and a relatively local history.",
+     "quote_zh": "他们依托极其有限的经验样本和相对局部的历史，构建起了放之四海而皆准的理论。",
+     "source": "Aeon · 重审全球资本主义与亚洲角色",
+     "note": "表示“依托……、建立在……的基础上”，在正式评论中常隐含“根基是否牢靠”的批判意味。此处指用极有限的经验样本“撑起”宏大普遍理论，画面感强且比 based on 更有张力。",
+     "scene": "在论证归因、分析商业借势增长或批判某项论断以偏概全时使用。",
+     "synonyms": [
+      "on the strength of",
+      "off the back of"
+     ],
+     "dict": {
+      "en": "The advertising agency secured the contract on the back of its previous successful campaigns.",
+      "zh": "由于前期的宣传工作富有成效，这家广告公司最终获得了该合同。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/on-the-back-of"
+     }
+    },
+    {
+     "id": "2026-12-22-pale-in-comparison-with",
+     "expr": "pale in comparison with",
+     "core": "pale in comparison",
+     "def": "to seem much less impressive, important, or severe when compared with something else",
+     "quote": "To be sure, there were rich people in the past who were not merchants, and there were moments of slow economic growth and technical innovation prior to capitalism as well – but they paled in comparison with what the capitalist revolution would eventually unleash.",
+     "quote_zh": "诚然，过去也有并非商人的富人，资本主义出现之前也曾有过缓慢的经济增长与技术创新——但与资本主义革命最终释放出的能量相比，这些都相形见绌。",
+     "source": "Aeon · 重审全球资本主义与亚洲角色",
+     "note": "意为“与……相比黯然失色、微不足道”，其中 pale 作动词用，传达出鲜明的高下对比。多用于宏观历史、数据对比或观点升华，可与 comparison to 互换。",
+     "scene": "在写作或演讲中进行历史纵深对比、突出新事物压倒性影响时使用。",
+     "synonyms": [
+      "fade into insignificance beside",
+      "be dwarfed by"
+     ],
+     "dict": {
+      "en": "I thought I was badly treated but my experiences pale in comparison with yours.",
+      "zh": "我以为自己受到了苛刻的对待，但我的经历和你的一比，真是小巫见大巫。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/pale-in-comparison"
+     }
+    },
+    {
+     "id": "2026-12-22-bells-and-whistles",
+     "expr": "bells and whistles",
+     "core": "bells and whistles",
+     "def": "attractive extra features or additions that are not strictly necessary for a product or service to work",
+     "quote": "“They make these districts and these school boards think that if they didn’t buy all these extra bells and whistles that they didn’t really care about their school,” she said.",
+     "quote_zh": "“他们让这些学区和校董会觉得，要是不买下所有这些额外的花哨配置，就好像不够关心自家学校似的，”她说。",
+     "source": "ProPublica Dec. 15, 2026 · 阿拉斯加校网天价补贴调查",
+     "note": "指产品或方案中“花哨但非必需的附加功能/噱头”，常带有“华而不实”或“过度包装”的微妙讽刺。无论口语吐槽产品冗余还是商务评审砍掉非核心需求都很地道。",
+     "scene": "在科技产品评估、商业谈判或教学讨论中批评华而不实的附加功能时使用。",
+     "synonyms": [
+      "frills",
+      "trimmings"
+     ],
+     "dict": {
+      "en": "Manufacturers still build luxury cars with all the bells and whistles.",
+      "zh": "制造商们依然在生产拥有各种花里胡哨功能的豪华汽车。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.propublica.org/article/alaska-schools-internet-gci",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/bells-and-whistles"
+     }
+    },
+    {
+     "id": "2026-12-22-corner-the-market-on",
+     "expr": "corner the market on",
+     "core": "corner the market",
+     "def": "to gain dominant control over a particular type of product, role, or niche, leaving little room for rivals",
+     "quote": "Rogen, who was on my list last year, for his frenzied turn in “The Studio,” has cornered the market on scruffy middle-aged stoner neurotics.",
+     "quote_zh": "去年曾因《片厂风云》中的狂躁演出登上我榜单的罗根，如今几乎垄断了“邋遢中年嗑药神经质男”这一戏路。",
+     "source": "The New Yorker December 21, 2026 · 年度最佳影视舞台表演盘点",
+     "note": "原指金融或商业上的“垄断市场、囤积居奇”，搭配 on 引申为“把某一特定类型或赛道做到无人能及/包揽专长”。用于文艺评论或人物评价时兼顾幽默与精准。",
+     "scene": "在文艺评论、人物剖析或商业定位讨论中形容某人独占某一细分领域时使用。",
+     "synonyms": [
+      "have a monopoly on",
+      "monopolize"
+     ],
+     "dict": {
+      "en": "They've more or less cornered the fast-food market - they're in every big city in the world.",
+      "zh": "他们几乎垄断了快餐市场——世界各大城市都有他们的分店。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.newyorker.com/culture/2026-in-review/the-best-performances-of-2026-from-the-super-bowl-to-the-jellicle-ball",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/corner-the-market"
+     }
+    },
+    {
+     "id": "2026-12-22-have-it-in-you",
+     "expr": "have it in you",
+     "core": "had it in him",
+     "def": "to possess a particular talent, courage, or capacity—often unexpectedly",
+     "quote": "Frankly, I didn’t know he had it in him.",
+     "quote_zh": "坦白说，我真不知道他居然还有这一手。",
+     "source": "The New Yorker December 21, 2026 · 年度最佳影视舞台表演盘点",
+     "note": "固定搭配，指“骨子里有这种潜质/居然有这一手”，最常见于“didn't know someone had it in them”句型中表达惊喜或刮目相看。语感极其自然，是母语者高频使用的评价习语。",
+     "scene": "在口语交流、剧评或人才评价中表达对某人意外潜能或突破表现的赞叹时使用。",
+     "synonyms": [
+      "be capable of it",
+      "have the makings of"
+     ],
+     "dict": {
+      "en": "His speech was really funny - we didn't know he had it in him.",
+      "zh": "他的发言真的很风趣——我们不知道他还有这一手。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.newyorker.com/culture/2026-in-review/the-best-performances-of-2026-from-the-super-bowl-to-the-jellicle-ball",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/have-it-in"
+     }
+    },
+    {
+     "id": "2026-12-22-there-s-a-case-to-be-made",
+     "expr": "there's a case to be made",
+     "core": "case to be made",
+     "def": "there are valid reasons or evidence to support a particular argument or interpretation",
+     "quote": "There’s a case to be made that the wordless Mr. Coyote is our last living silent-film star.",
+     "quote_zh": "完全有理由说，一言不发的歪心狼先生是我们硕果仅存的默片明星。",
+     "source": "The New Yorker December 21, 2026 · 年度最佳影视舞台表演盘点",
+     "note": "C2 级高频立论与缓和断言（hedging）框架，意为“有理由认为/这种说法不无道理”。既能自信地提出非主流洞见，又留有讨论余地，避免武断。",
+     "scene": "在辩论、文化评论或高阶学术讨论中提出有新意但具争议性的观点时使用。",
+     "synonyms": [
+      "one could argue that",
+      "it is arguable that"
+     ],
+     "dict": {
+      "en": "We will only publish a new edition if you can make a convincing case for it.",
+      "zh": "你能给出令人信服的理由我们才会出新版。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.newyorker.com/culture/2026-in-review/the-best-performances-of-2026-from-the-super-bowl-to-the-jellicle-ball",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/make-a-case-for"
+     }
+    },
+    {
+     "id": "2026-12-22-utterly-macabre",
+     "expr": "utterly macabre",
+     "core": "utterly macabre",
+     "def": "extremely disturbing, grim, and unsettling because of an association with death or horror",
+     "quote": "Speaking to public broadcaster DR, Nielsen said the conversations that officials had during the dispute were \"utterly macabre\".",
+     "quote_zh": "尼尔森对丹麦公共广播公司 DR 表示，官员们在争端期间的那些谈话“令人毛骨悚然”。",
+     "source": "BBC News · 格陵兰总理谈美军扣押预案",
+     "note": "macabre 指带有死亡或诡异色彩的“毛骨悚然”，属典型 C2 形容词；与极度副词 utterly 搭配比 very 更地道，突显事态的荒诞与阴森感。",
+     "scene": "在评论极端政治危机、黑色幽默事件或令人不安的决策讨论时使用，能瞬间提升表达的画面感与批判力度。",
+     "synonyms": [
+      "deeply unsettling",
+      "chillingly grim",
+      "ghoulish"
+     ],
+     "dict": {
+      "en": "She has a pretty macabre sense of humour.",
+      "zh": "她有一种颇让人害怕的幽默感。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.bbc.com/news/articles/c6reed4zxn88o",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/macabre"
+     }
+    },
+    {
+     "id": "2026-12-22-take-centre-stage",
+     "expr": "take centre stage",
+     "core": "take center stage",
+     "def": "to become the primary focus of attention, activity, or emotion",
+     "quote": "Egede told DR: \"I couldn't really sleep. Every now and then, despair would take centre stage.\"",
+     "quote_zh": "埃格德告诉 DR：“我几乎睡不着觉，绝望的情绪时不时就会占据心头。”",
+     "source": "BBC News · 格陵兰外长谈危机心理压力",
+     "note": "原指剧场中站上舞台中央，此处以抽象情绪 despair 作主语构成拟人隐喻，表示绝望情绪完全占据上风。英式拼写为 centre，美式为 center，后接动词时常用于被动或拟人化修辞。",
+     "scene": "在高级叙事、演讲或深度访谈中，用于描写某种情绪、议题或矛盾压倒一切、成为核心焦点。",
+     "synonyms": [
+      "come to the fore",
+      "dominate the scene",
+      "take hold"
+     ],
+     "dict": {
+      "en": "She always likes to take centre stage in whatever she does.",
+      "zh": "她无论做什么，都喜欢成为关注的焦点。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.bbc.com/news/articles/c6reed4zxn88o",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/take-centre-stage"
+     }
+    },
+    {
+     "id": "2026-12-22-downward-spiral",
+     "expr": "downward spiral",
+     "core": "downward spiral",
+     "def": "a process in which a bad situation gets progressively and rapidly worse",
+     "quote": "The remarks prompted outcry from Greenlanders, Danes and European leaders who at the time issued a joint statement saying his words \"undermine transatlantic relations and risk a dangerous downward spiral\".",
+     "quote_zh": "这番言论引发了格陵兰人、丹麦人以及欧洲领导人的强烈抗议，各方当时发表联合声明称，他的言辞“破坏跨大西洋关系，并可能引发危险的恶性循环”。",
+     "source": "BBC News · 美格争端引发欧洲盟友抗议",
+     "note": "指环环相扣、难以自拔的“恶性循环”或“加速下滑”，常与 risk、trigger、enter 等动词搭配。相较于简单的 get worse，更精准传达局势失控的动态感。",
+     "scene": "在国际关系评述、经济形势分析或议论文中，用来警示某种行为或政策可能引发的连锁恶化后果。",
+     "synonyms": [
+      "vicious cycle",
+      "tailspin",
+      "steep decline"
+     ],
+     "dict": {
+      "en": "We have to avoid the downward spiral in which unemployment leads to homelessness and then to crime.",
+      "zh": "我们必须避免失业导致无家可归，进而导致犯罪的恶性循环。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://www.bbc.com/news/articles/c6reed4zxn88o",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/spiral"
+     }
+    },
+    {
+     "id": "2026-12-22-afford-little-cause-for",
+     "expr": "afford little cause for",
+     "core": "cause for celebration",
+     "def": "to provide very little reason or justification for celebrating or feeling optimistic",
+     "quote": "On Dec. 29, Guatemala marks the 30th anniversary of a peace accord struck to end an internal armed conflict that began in the early 1960s. The anniversary affords little cause for celebration.",
+     "quote_zh": "12 月 29 日，危地马拉将迎来旨在结束 20 世纪 60 年代初爆发的国内武装冲突的和平协议签署 30 周年纪念日。然而，这个纪念日却几乎没有什么值得庆贺的理由。",
+     "source": "The Conversation 2026-12-21 · 危地马拉内战停火三十周年",
+     "note": "此处 afford 为正式书面用法，意为“提供、带来”，常搭配抽象名词（如 cause、opportunity、relief）；再用 little 构成低调反讽（litotes），委婉表达“毫无值得庆贺之处”。",
+     "scene": "在社论、历史回顾或学术写作开篇时，用于克制而冷峻地引出“现状远非表面那般乐观”的批判基调。",
+     "synonyms": [
+      "give little reason for",
+      "leave little room for",
+      "warrant little"
+     ],
+     "dict": {
+      "en": "The hut afforded little protection from the elements.",
+      "zh": "这间棚屋几乎不能遮风挡雨。",
+      "src": "Cambridge"
+     },
+     "links": {
+      "source": "https://theconversation.com/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guatemalans-297936",
+      "dict": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/afford"
+     }
+    }
+   ]
+  }
+ ]
+}
