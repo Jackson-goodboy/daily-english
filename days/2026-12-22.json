@@ -1705,14 +1705,20 @@
       "on this point",
       "in this regard"
      ],
-     "dict": null,
+     "dict": {
+      "en": "I'll let you have the money, so there's nothing to worry about on that score.",
+      "zh": "我会给你钱的，这样你就不用为钱的事担心了。",
+      "src": "Cambridge"
+     },
      "links": {
       "source": "https://lexfridman.com/irving-finkel-transcript"
      },
      "audio": {
       "expr": "audio/2026-12-22/2026-12-22-on-this-score-expr.mp3",
-      "quote": "audio/2026-12-22/2026-12-22-on-this-score-quote.mp3"
-     }
+      "quote": "audio/2026-12-22/2026-12-22-on-this-score-quote.mp3",
+      "dict": "audio/2026-12-22/2026-12-22-on-this-score-dict.mp3"
+     },
+     "dict_url": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/score"
     },
     {
      "id": "2026-12-22-not-a-question-of-if-just-a-matter-of-when",
@@ -1847,14 +1853,20 @@
       "tarry over",
       "elaborate on"
      ],
-     "dict": null,
+     "dict": {
+      "en": "Unfortunately the tax will linger on until April.",
+      "zh": "遗憾的是，这项税费将一直持续到四月。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://lexfridman.com/michael-levin-2-transcript"
      },
      "audio": {
       "expr": "audio/2026-12-22/2026-12-22-linger-on-expr.mp3",
-      "quote": "audio/2026-12-22/2026-12-22-linger-on-quote.mp3"
-     }
+      "quote": "audio/2026-12-22/2026-12-22-linger-on-quote.mp3",
+      "dict": "audio/2026-12-22/2026-12-22-linger-on-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/linger"
     },
     {
      "id": "2026-12-22-no-pun-intended",

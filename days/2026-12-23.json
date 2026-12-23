@@ -1445,14 +1445,20 @@
       "social cohesion",
       "social structure"
      ],
-     "dict": null,
+     "dict": {
+      "en": "The country’s social fabric is disintegrating.",
+      "zh": "这个国家的社会结构正在瓦解。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://lexfridman.com/keyu-jin-transcript"
      },
      "audio": {
       "expr": "audio/2026-12-23/2026-12-23-social-fabric-expr.mp3",
-      "quote": "audio/2026-12-23/2026-12-23-social-fabric-quote.mp3"
-     }
+      "quote": "audio/2026-12-23/2026-12-23-social-fabric-quote.mp3",
+      "dict": "audio/2026-12-23/2026-12-23-social-fabric-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/fabric"
     },
     {
      "id": "2026-12-23-at-30-000-feet",
@@ -1493,14 +1499,20 @@
       "play different roles",
       "serve multiple functions"
      ],
-     "dict": null,
+     "dict": {
+      "en": "For this movie, she is wearing the hats of director and actress.",
+      "zh": "在这个电影里，她身兼导演和女主角两职。",
+      "src": "Cambridge"
+     },
      "links": {
       "source": "https://conversationswithtyler.com/episodes/kim-bowes/"
      },
      "audio": {
       "expr": "audio/2026-12-23/2026-12-23-wear-many-hats-expr.mp3",
-      "quote": "audio/2026-12-23/2026-12-23-wear-many-hats-quote.mp3"
-     }
+      "quote": "audio/2026-12-23/2026-12-23-wear-many-hats-quote.mp3",
+      "dict": "audio/2026-12-23/2026-12-23-wear-many-hats-dict.mp3"
+     },
+     "dict_url": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/hat"
     },
     {
      "id": "2026-12-23-be-of-the-view-that",
@@ -1659,14 +1671,20 @@
       "in reality",
       "actually"
      ],
-     "dict": null,
+     "dict": {
+      "en": "We were assured that the prisoners were being well treated, when in point of fact they were living in terrible conditions.",
+      "zh": "我们曾被保证囚犯待遇良好，而事实上他们生活在极恶劣的环境中。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://conversationswithtyler.com/episodes/arthur-brooks/"
      },
      "audio": {
       "expr": "audio/2026-12-23/2026-12-23-in-point-of-fact-expr.mp3",
-      "quote": "audio/2026-12-23/2026-12-23-in-point-of-fact-quote.mp3"
-     }
+      "quote": "audio/2026-12-23/2026-12-23-in-point-of-fact-quote.mp3",
+      "dict": "audio/2026-12-23/2026-12-23-in-point-of-fact-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/in-point-of-fact"
     },
     {
      "id": "2026-12-23-not-all-are-created-equal",
@@ -1706,14 +1724,20 @@
       "be apt to",
       "have a habit of"
      ],
-     "dict": null,
+     "dict": {
+      "en": "Cheer up – these problems have a way of working out.",
+      "zh": "振作点——这些问题总会有办法解决的。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://freakonomics.com/podcast/how-to-run-an-institution-in-an-anti-institution-era-better-in-person/"
      },
      "audio": {
       "expr": "audio/2026-12-23/2026-12-23-have-a-way-of-doing-something-expr.mp3",
-      "quote": "audio/2026-12-23/2026-12-23-have-a-way-of-doing-something-quote.mp3"
-     }
+      "quote": "audio/2026-12-23/2026-12-23-have-a-way-of-doing-something-quote.mp3",
+      "dict": "audio/2026-12-23/2026-12-23-have-a-way-of-doing-something-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/have-a-way-of-doing-something"
     },
     {
      "id": "2026-12-23-if-not",
@@ -1729,14 +1753,20 @@
       "possibly even",
       "perhaps even"
      ],
-     "dict": null,
+     "dict": {
+      "en": "I hope to see you there but, if not, I'll call you.",
+      "zh": "我希望在那里能见到你，如果没有的话，我会给你打电话的。",
+      "src": "Cambridge"
+     },
      "links": {
       "source": "https://freakonomics.com/podcast/how-to-run-an-institution-in-an-anti-institution-era-better-in-person/"
      },
      "audio": {
       "expr": "audio/2026-12-23/2026-12-23-if-not-expr.mp3",
-      "quote": "audio/2026-12-23/2026-12-23-if-not-quote.mp3"
-     }
+      "quote": "audio/2026-12-23/2026-12-23-if-not-quote.mp3",
+      "dict": "audio/2026-12-23/2026-12-23-if-not-dict.mp3"
+     },
+     "dict_url": "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/not"
     },
     {
      "id": "2026-12-23-and-counting",
@@ -1752,14 +1782,20 @@
       "and still rising",
       "and still going"
      ],
-     "dict": null,
+     "dict": {
+      "en": "His book has topped the best-seller list for 12 weeks and counting.",
+      "zh": "他的书已经连续12周蝉联畅销书榜首，而且还在继续。",
+      "src": "Cambridge · AI译"
+     },
      "links": {
       "source": "https://www.thisamericanlife.org/886/transcript"
      },
      "audio": {
       "expr": "audio/2026-12-23/2026-12-23-and-counting-expr.mp3",
-      "quote": "audio/2026-12-23/2026-12-23-and-counting-quote.mp3"
-     }
+      "quote": "audio/2026-12-23/2026-12-23-and-counting-quote.mp3",
+      "dict": "audio/2026-12-23/2026-12-23-and-counting-dict.mp3"
+     },
+     "dict_url": "https://dictionary.cambridge.org/dictionary/english/and-counting"
     },
     {
      "id": "2026-12-23-all-the-way-down",
@@ -1824,14 +1860,20 @@
       "on their own account",
       "self-confessedly"
      ],
-     "dict": null,
+     "dict": {
+      "en": "By his own admission he has achieved little since he took over the company.",
+      "zh": "连他自己也承认，自从接管公司以来他几乎没取得什么成就。",
+      "src": "Cambridge · AI译"
+     },
      "links": {
       "source": "https://www.thisamericanlife.org/885/transcript"
      },
      "audio": {
       "expr": "audio/2026-12-23/2026-12-23-by-one-s-own-admission-expr.mp3",
-      "quote": "audio/2026-12-23/2026-12-23-by-one-s-own-admission-quote.mp3"
-     }
+      "quote": "audio/2026-12-23/2026-12-23-by-one-s-own-admission-quote.mp3",
+      "dict": "audio/2026-12-23/2026-12-23-by-one-s-own-admission-dict.mp3"
+     },
+     "dict_url": "https://dictionary.cambridge.org/dictionary/english/by-own-admission"
     },
     {
      "id": "2026-12-23-not-least-of-which",
@@ -2819,14 +2861,20 @@
       "suggest the potential for",
       "open the door to"
      ],
-     "dict": null,
+     "dict": {
+      "en": "The government has raised the possibility of an early election next year.",
+      "zh": "政府已经提出了明年提前举行大选的可能性。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://www.bbc.com/news/articles/cjn55ze74y5vo"
      },
      "audio": {
       "expr": "audio/2026-12-23/2026-12-23-raise-the-possibility-of-expr.mp3",
-      "quote": "audio/2026-12-23/2026-12-23-raise-the-possibility-of-quote.mp3"
-     }
+      "quote": "audio/2026-12-23/2026-12-23-raise-the-possibility-of-quote.mp3",
+      "dict": "audio/2026-12-23/2026-12-23-raise-the-possibility-of-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/possibility"
     },
     {
      "id": "2026-12-23-hang-up-one-s-spurs",

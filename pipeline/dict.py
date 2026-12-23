@@ -64,19 +64,101 @@ def norm(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
+def clean_variants(phrase):
+    """Generate cleaned query variants for idioms/frames with placeholders."""
+    variants = [phrase.strip()]
+    p = phrase.strip()
+    # Strip trailing '+ adj.' / 'X' / '...' patterns
+    p1 = re.sub(r'\s*\+\s*adj\.?', '', p, flags=re.I)
+    p1 = re.sub(r'\b(?:someone|somebody|something|oneself)\b', '', p1, flags=re.I)
+    p1 = re.sub(r"\bone's\b|\btheir own\b|\byour own\b|\bhis or her\b", '', p1, flags=re.I)
+    p1 = re.sub(r'\bdoing\b', '', p1, flags=re.I)
+    p1 = re.sub(r'\s*\.\.\.\s*', ' ', p1)
+    p1 = re.sub(r'\s+', ' ', p1).strip(' ,.')
+    if p1 and p1.lower() != p.lower():
+        variants.append(p1)
+    # Strip leading 'be '
+    if p1.lower().startswith('be '):
+        variants.append(p1[3:].strip())
+    # Deduplicate preserving order
+    seen = set()
+    out = []
+    for v in variants:
+        vl = v.lower()
+        if vl and vl not in seen and len(v) >= 2:
+            seen.add(vl)
+            out.append(v)
+    return out
+
+
+def core_word(phrase):
+    """Pick the most distinctive content word from an idiom/phrase for fallback lookup."""
+    stop = {
+        'a', 'an', 'the', 'of', 'to', 'in', 'on', 'at', 'for', 'by', 'with', 'from',
+        'up', 'out', 'off', 'down', 'into', 'over', 'about', 'against', 'not', 'no',
+        'be', 'is', 'are', 'was', 'were', 'been', 'have', 'has', 'had', 'do', 'does',
+        'doing', 'get', 'got', 'make', 'take', 'give', 'go', 'come', 'it', 'its',
+        'one', "one's", 'own', 'someone', "someone's", 'somebody', 'something',
+        'their', 'your', 'my', 'his', 'her', 'our', 'that', 'this', 'those', 'these',
+        'as', 'if', 'and', 'or', 'but', 'all', 'any', 'more', 'most', 'none', 'than',
+        'many', 'much', 'such', 'other', 'x', 'y', 'adj', 'way', 'end', 'point',
+        'least', 'which', 'what', 'where', 'when', 'how', 'who', 'will', 'would',
+    }
+    words = re.findall(r"[a-zA-Z]+", phrase.lower())
+    cands = [w for w in words if w not in stop and len(w) >= 3]
+    if not cands:
+        return None
+    # Prefer longest/rarest-looking word near the end (idiom anchor)
+    return sorted(cands, key=lambda w: (len(w), words.index(w)), reverse=True)[0]
+
+
+def lookup_url(name, tpl, cfg, query):
+    s, base = fetch(tpl.format(q=quote_plus(query)))
+    if not base:
+        return []
+    raw = open(base + '.html').read()
+    m = re.search(r'rel="canonical" href="([^"]+)"', raw)
+    url = m.group(1) if m else tpl.format(q=quote_plus(query))
+    if 'spellcheck' in url or '/search/' in url:
+        return []
+    p = Ex(cfg)
+    p.feed(raw)
+    cid_str = os.path.basename(base)
+    return [{'dict': name, 'url': url, 'cache_id': cid_str, **e} for e in p.out[:80]]
+
+
 def lookup(phrase):
     res = []
-    for name, tpl, cfg in DICTS:
-        s, base = fetch(tpl.format(q=quote_plus(phrase)))
-        if not base: continue
-        raw = open(base + '.html').read()
-        m = re.search(r'rel="canonical" href="([^"]+)"', raw)
-        url = m.group(1) if m else tpl.format(q=quote_plus(phrase))
-        if 'spellcheck' in url or '/search/' in url: continue  # not found
-        p = Ex(cfg); p.feed(raw)
-        cid_str = os.path.basename(base)
-        for e in p.out[:40]:
-            res.append({'dict': name, 'url': url, 'cache_id': cid_str, **e})
+    # Tier 1 & 2: direct lookup with exact phrase and cleaned variants
+    for v in clean_variants(phrase):
+        for name, tpl, cfg in DICTS:
+            hits = lookup_url(name, tpl, cfg, v)
+            if hits:
+                res.extend(hits[:40])
+        if res:
+            return res
+
+    # Tier 3: core word fallback, filtering examples that share >=2 distinctive words or the core word + another word
+    cw = core_word(phrase)
+    if cw:
+        stop = {'a', 'an', 'the', 'of', 'to', 'in', 'on', 'at', 'for', 'by', 'with', 'from', 'be', 'is', 'are', 'have', 'do', 'it', 'one', 'someone', 'something', 'their', 'your', 'his', 'her', 'own'}
+        key_words = [w for w in re.findall(r"[a-zA-Z]+", phrase.lower()) if w not in stop and len(w) >= 2]
+        for name, tpl, cfg in DICTS:
+            hits = lookup_url(name, tpl, cfg, cw)
+            if not hits:
+                continue
+            scored = []
+            for h in hits:
+                en_l = h['en'].lower()
+                def_l = (h.get('def') or '').lower()
+                hw_l = (h.get('hw') or '').lower()
+                blob = f"{en_l} {def_l} {hw_l}"
+                matches = sum(1 for w in key_words if w in blob)
+                # Require at least 2 key words matching (or exact phrase match in en)
+                if matches >= min(2, len(key_words)) and cw in en_l:
+                    scored.append((matches, h))
+            scored.sort(key=lambda x: x[0], reverse=True)
+            res.extend([h for _, h in scored[:15]])
     return res
 
 

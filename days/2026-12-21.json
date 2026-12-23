@@ -1673,14 +1673,20 @@
       "be completely transparent",
       "have nothing to hide"
      ],
-     "dict": null,
+     "dict": {
+      "en": "The natural world was an open book to him.",
+      "zh": "自然界在他面前就像一本摊开的书，一目了然。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://lexfridman.com/larry-lawton-transcript"
      },
      "audio": {
       "expr": "audio/2026-12-21/2026-12-21-be-an-open-book-expr.mp3",
-      "quote": "audio/2026-12-21/2026-12-21-be-an-open-book-quote.mp3"
-     }
+      "quote": "audio/2026-12-21/2026-12-21-be-an-open-book-quote.mp3",
+      "dict": "audio/2026-12-21/2026-12-21-be-an-open-book-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/be-an-open-book"
     },
     {
      "id": "2026-12-21-butt-up-against",
@@ -1721,14 +1727,20 @@
       "for argument's sake",
       "let us suppose"
      ],
-     "dict": null,
+     "dict": {
+      "en": "Let’s say, just for the sake of argument, that you’ve got £200 to invest.",
+      "zh": "打个比方说，姑且假设你有200英镑用来投资。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://lexfridman.com/math-ai-crisis-transcript"
      },
      "audio": {
       "expr": "audio/2026-12-21/2026-12-21-for-the-sake-of-argument-expr.mp3",
-      "quote": "audio/2026-12-21/2026-12-21-for-the-sake-of-argument-quote.mp3"
-     }
+      "quote": "audio/2026-12-21/2026-12-21-for-the-sake-of-argument-quote.mp3",
+      "dict": "audio/2026-12-21/2026-12-21-for-the-sake-of-argument-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/for-the-sake-of-argument"
     },
     {
      "id": "2026-12-21-the-dead-hand-of",
@@ -1887,14 +1899,20 @@
       "as a matter of fact",
       "by coincidence"
      ],
-     "dict": null,
+     "dict": {
+      "en": "As it happens, I know someone who might be able to help.",
+      "zh": "巧的是，我正好认识一个可能帮得上忙的人。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://freakonomics.com/podcast/the-greatest-piece-of-participatory-art-ever-created-update/"
      },
      "audio": {
       "expr": "audio/2026-12-21/2026-12-21-as-it-happens-expr.mp3",
-      "quote": "audio/2026-12-21/2026-12-21-as-it-happens-quote.mp3"
-     }
+      "quote": "audio/2026-12-21/2026-12-21-as-it-happens-quote.mp3",
+      "dict": "audio/2026-12-21/2026-12-21-as-it-happens-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/as-it-happens-it-just-so-happens"
     },
     {
      "id": "2026-12-21-discount-something",
@@ -2857,14 +2875,20 @@
       "one of a kind",
       "in a league of one's own"
      ],
-     "dict": null,
+     "dict": {
+      "en": "Tammy was unlike any other woman I have ever known.",
+      "zh": "塔米和我认识的任何其他女人都不一样。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://www.bbc.com/news/articles/c3y00rpvzy8yo"
      },
      "audio": {
       "expr": "audio/2026-12-21/2026-12-21-unlike-any-other-expr.mp3",
-      "quote": "audio/2026-12-21/2026-12-21-unlike-any-other-quote.mp3"
-     }
+      "quote": "audio/2026-12-21/2026-12-21-unlike-any-other-quote.mp3",
+      "dict": "audio/2026-12-21/2026-12-21-unlike-any-other-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/unlike"
     },
     {
      "id": "2026-12-21-of-all-x-none-more-than-y",
@@ -4664,14 +4688,20 @@
       "less markedly",
       "in a more limited way"
      ],
-     "dict": null,
+     "dict": {
+      "en": "Most companies operate in conditions that are to a greater or lesser extent competitive.",
+      "zh": "大多数公司都是在或多或少存在竞争的环境中运营的。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://lexfridman.com/dhh-2-transcript"
      },
      "audio": {
       "expr": "audio/2026-12-21/2026-12-21-to-a-lesser-extent-expr.mp3",
-      "quote": "audio/2026-12-21/2026-12-21-to-a-lesser-extent-quote.mp3"
-     }
+      "quote": "audio/2026-12-21/2026-12-21-to-a-lesser-extent-quote.mp3",
+      "dict": "audio/2026-12-21/2026-12-21-to-a-lesser-extent-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/to-a-greater-or-lesser-extent"
     },
     {
      "id": "2026-12-21-be-born-out-of",
@@ -4711,14 +4741,20 @@
       "prevail in the end",
       "turn the tables"
      ],
-     "dict": null,
+     "dict": {
+      "en": "Men make jokes about women drivers, but women have the last laugh – their insurance rates are cheaper.",
+      "zh": "男人总拿女司机开玩笑，但笑到最后的却是女人——她们的保费更低。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://lexfridman.com/anthony-kaldellis-transcript"
      },
      "audio": {
       "expr": "audio/2026-12-21/2026-12-21-have-the-last-laugh-expr.mp3",
-      "quote": "audio/2026-12-21/2026-12-21-have-the-last-laugh-quote.mp3"
-     }
+      "quote": "audio/2026-12-21/2026-12-21-have-the-last-laugh-quote.mp3",
+      "dict": "audio/2026-12-21/2026-12-21-have-the-last-laugh-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/have-the-last-laugh"
     },
     {
      "id": "2026-12-21-bring-something-to-bear",
@@ -4735,14 +4771,20 @@
       "marshal",
       "deploy"
      ],
-     "dict": null,
+     "dict": {
+      "en": "The full force of the law was brought to bear on anyone who criticized the government.",
+      "zh": "任何批评政府的人都要承受法律的全部威力。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://lexfridman.com/jensen-huang-transcript"
      },
      "audio": {
       "expr": "audio/2026-12-21/2026-12-21-bring-something-to-bear-expr.mp3",
-      "quote": "audio/2026-12-21/2026-12-21-bring-something-to-bear-quote.mp3"
-     }
+      "quote": "audio/2026-12-21/2026-12-21-bring-something-to-bear-quote.mp3",
+      "dict": "audio/2026-12-21/2026-12-21-bring-something-to-bear-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/bring-something-to-bear-on-upon-something"
     },
     {
      "id": "2026-12-21-a-long-time-in-coming",
@@ -4830,14 +4872,20 @@
       "if at all",
       "rather"
      ],
-     "dict": null,
+     "dict": {
+      "en": "Sam didn’t seem too disappointed at losing. If anything, he seemed relieved that it was all over.",
+      "zh": "山姆对输掉比赛似乎并没太失望。要说有什么的话，他倒像是终于解脱了。",
+      "src": "Longman · AI译"
+     },
      "links": {
       "source": "https://conversationswithtyler.com/episodes/jared-diamond/"
      },
      "audio": {
       "expr": "audio/2026-12-21/2026-12-21-if-anything-expr.mp3",
-      "quote": "audio/2026-12-21/2026-12-21-if-anything-quote.mp3"
-     }
+      "quote": "audio/2026-12-21/2026-12-21-if-anything-quote.mp3",
+      "dict": "audio/2026-12-21/2026-12-21-if-anything-dict.mp3"
+     },
+     "dict_url": "https://www.ldoceonline.com/dictionary/if-anything"
     }
    ]
   },
